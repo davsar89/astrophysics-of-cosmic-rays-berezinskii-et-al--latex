@@ -1,0 +1,329 @@
+\chapter{General Information on Cosmic Rays and on the Interstellar Medium}
+
+\section{Notations and definitions}
+
+One of the basic quantities characterising cosmic rays is their intensity~$I$. By definition, $I$ is the number of particles per unit solid angle that pass per unit time through a unit area perpendicular to the direction of observation. Thus, $I$ is measured in the units: (number of particles)\,cm$^{-2}$\,s$^{-1}$\,sr$^{-1}$.
+
+The flux of particles of type~$i$ for which the intensity is equal to~$I_i$ is $F_{i,\Omega} = \int I_i \cos\theta\,\mathrm{d}\Omega$, where $\theta$ is the angle between the normal to the plane and the direction of the velocity of the particle, and $\mathrm{d}\Omega$ is a solid angle element. For isotropic emission the particle flux $F_i$ from the hemisphere of directions is equal to
+\begin{equation}
+F_i = 2\pi \int_0^{\pi/2} I_i \cos\theta \sin\theta\,\mathrm{d}\theta = \pi I_i.
+\label{eq:2.1}
+\end{equation}
+
+In the case of isotropic emission the density $N_i$ of particles with velocity~$v$ is equal to
+\begin{equation}
+N_i = 4\pi I_i / v.
+\label{eq:2.2}
+\end{equation}
+
+Usually we are not dealing with monoenergetic particles, but with an energy distribution of particles. In this case we introduce the spectral (differential) intensity $I_i(E)$ and $I_i(E)\,\mathrm{d}E$ is the intensity of particles of type~$i$ in the energy interval from $E$ to $E + \mathrm{d}E$. The intensity of particles with a total energy larger than~$E$ (integral intensity) is equal to
+\begin{equation}
+I_i(> E) = \int_E^\infty I_i(E)\,\mathrm{d}E.
+\label{eq:2.3}
+\end{equation}
+
+For an isotropic distribution of particles with mass $m_i$ the particle density is
+\begin{equation}
+N_i(> E) = 4\pi \int_E^\infty \frac{I_i(E)}{v}\,\mathrm{d}E, \qquad E = \frac{m_i c^2}{\sqrt{1 - v^2/c^2}} = m_i c^2 + E_k.
+\label{eq:2.4}
+\end{equation}
+
+The kinetic energy density of isotropic cosmic rays is
+\begin{equation}
+w_i = \int E_k N_i(E)\,\mathrm{d}E = 4\pi \int \frac{E_k I_i(E)}{v}\,\mathrm{d}E.
+\label{eq:2.5}
+\end{equation}
+
+For nuclei it is convenient to use not only the total energy~$E$ or the kinetic energy~$E_k$, but also the total energy per nucleon $\epsilon = E/A$ or the kinetic energy per nucleon $\epsilon_k = E_k/A$, where $A$ is the mass number of the nucleus. Often one also uses the quantity $R = pc/Ze$, the so-called particle rigidity, which determines the radius of curvature of its trajectory in a magnetic field ($p = mv/\sqrt{1-v^2/c^2}$ is the momentum of the particle and $Ze$ the charge). In a uniform magnetic field of strength~$\bm{H}$ the particle moves along a helical path with the axis along the magnetic field and with a radius $r_H \sin\theta$, where $r_H = R/H$ and $\theta$ is the angle between the direction of the velocity of the particle and the direction of the field (pitch angle), which remains constant during the motion.
+
+The expressions given above assume that the particles are distributed isotropically over the directions. These definitions are convenient, since the cosmic rays on Earth, excluding the effect of the magnetic field of the Earth, are highly isotropic. However, in certain cases when we are especially interested in anisotropies, it is convenient to introduce a quantity which characterises the degree of anisotropy of the cosmic rays. It is defined as
+\begin{equation}
+|\delta| = (I_{\max} - I_{\min})/(I_{\max} + I_{\min}).
+\label{eq:2.6}
+\end{equation}
+where $I_{\max}$ and $I_{\min}$ are respectively the maximum and the minimum of the particle intensity as a function of the direction (here we assume that the function $I(\theta)$ has only one maximum, let us say, in the direction $\theta = 0$. In other words, we assume a dependence of the type $I(\theta) = I_0 + I_1\cos\theta$, so that $\delta = I_1/I_0$). The direction of the vector~$\bm{\delta}$ coincides with the maximum intensity.
+
+All the information on the distribution of cosmic rays is also contained in the momentum distribution function $f(t,\bm{r},\bm{p})$. The number of cosmic-ray particles of type~$i$ at the time~$t$ and at the point~$\bm{r}$ in the volume element $\mathrm{d}V = \mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$ is given by the expression
+\begin{equation}
+N_i(t,\bm{r})\,\mathrm{d}V = \mathrm{d}V \int \mathrm{d}^3 p\, f_i(t,\bm{r},\bm{p}).
+\label{eq:2.7}
+\end{equation}
+
+Let us give another useful relation:
+\begin{equation}
+I(t,\bm{r},E,\theta,\varphi) = p^2 f(t,\bm{r},\bm{p});
+\label{eq:2.8}
+\end{equation}
+here $\theta$ and $\varphi$ are the angles of the spherical coordinate system in momentum space.
+
+By means of the distribution function $f(t,\bm{r},\bm{p})$ it is convenient to introduce the following definition of the average flux (current) density as a vector quantity:
+\begin{equation}
+\bm{J}(t,\bm{r},\bm{p}) = \frac{1}{4\pi}\int f(t,\bm{r},\bm{p})\bm{v}\,\mathrm{d}\Omega.
+\label{eq:2.9}
+\end{equation}
+Here, the notation $\int\mathrm{d}\Omega$ denotes integration over the angular variables in momentum space, i.e., $\int\mathrm{d}\varphi\sin\theta\,\mathrm{d}\theta$.
+
+For the physics of cosmic rays, an important example of an anisotropic distribution of particles is the anisotropy observed by an observer who is in motion relative to the coordinate system in which the distribution of cosmic rays is isotropic (the Compton--Getting effect~[1, 2]). Let the velocity of the observer in this system be equal to $-\bm{u}$ ($u \ll v$, the velocity of the particles). Let us introduce two particle distribution functions: $f(\bm{r},\bm{p})$ is the distribution function in the coordinate system in which the cosmic rays are isotropic, and $f'(\bm{r}',\bm{p}')$ is the distribution function in the reference system in which the observer is at rest. It is easy to show that the quantity $f(\bm{r},\bm{p})$ is Lorentz invariant~[3], i.e.,
+\begin{equation}
+f(\bm{r},\bm{p}) = f'(\bm{r}',\bm{p}').
+\label{eq:2.10}
+\end{equation}
+
+Taking into account that to first order in $u/v$ we have
+\begin{equation}
+\bm{p} - \bm{p}' = p\bm{u}/v,
+\label{eq:2.11}
+\end{equation}
+we obtain from (\ref{eq:2.10})
+\begin{equation}
+f'(\bm{r}',\bm{p}') \approx f(\bm{r}',\bm{p}') - \frac{p}{v}\bm{u}\cdot\frac{\partial f(\bm{r}',\bm{p}')}{\partial \bm{p}'} = f(\bm{r}',\bm{p}')\left(1 - \frac{\bm{u}\cdot\bm{p}}{vp}\frac{\mathrm{d}\ln f}{\mathrm{d}\ln p'}\right).
+\label{eq:2.12}
+\end{equation}
+
+The anisotropy due to the motion of the observer is equal to
+\begin{equation}
+\delta_{\text{C--G}} = -\frac{\mathrm{d}\ln f}{\mathrm{d}\ln p}\frac{u}{v}.
+\label{eq:2.13}
+\end{equation}
+
+The latter expression written in terms of the differential intensity $I(E)$ of the cosmic rays takes the form
+\begin{equation}
+\delta_{\text{C--G}} = \left(2 - \frac{E^2 - m^2c^4}{E^2}\frac{\mathrm{d}\ln I(E)}{\mathrm{d}\ln E}\right)\frac{u}{v}.
+\label{eq:2.14}
+\end{equation}
+
+It is easy to determine the particle flux due to the Compton--Getting effect by means of Eqs.~(\ref{eq:2.9}) and~(\ref{eq:2.12}):
+\begin{equation}
+\bm{J}_{\text{C--G}}(\bm{p}) = -\tfrac{1}{3}\bm{u}p\,\partial f/\partial p.
+\label{eq:2.15}
+\end{equation}
+
+The integrated density of the particle flux amounts to
+\begin{equation}
+4\pi\int \bm{J}_{\text{C--G}}(\bm{p})p^2\,\mathrm{d}p = \bm{u}N;
+\label{eq:2.16}
+\end{equation}
+here, $N$ is the total particle density.
+
+In describing the motion of cosmic rays one often uses the diffusion approximation.\footnote{We note that the applicability of the diffusion approximation does not exclude a more complicated angular dependence of $I(\theta)$ (for more details see \S3 of Chapter~IX).} Let us consider in the framework of this approximation the anisotropy arising due to the nonuniform spatial distribution of the cosmic-ray density.
+
+Let the angular dependence of the intensity of the cosmic rays at the point of observation be described by the expression $I = I_0 + I_1\cos\theta$, where $I_1 \ll I_0$. Let us choose the direction at maximum intensity as the $z$ axis. In this case the particle flux is directed along the $z$ axis and is equal to
+\begin{equation}
+J_z(E) = \int I_1(E)\cos^2\theta\sin\theta\,\mathrm{d}\theta\,\mathrm{d}\varphi = \tfrac{4}{3}\pi I_1(E).
+\label{eq:2.17}
+\end{equation}
+
+But in the diffusion approximation the particle flux should be equal to
+\begin{equation}
+J_z(E) = -D_{zz}\,\partial N(E)/\partial z
+\label{eq:2.18}
+\end{equation}
+($D_{zz}$ is a component of the diffusion tensor). From Eqs.~(\ref{eq:2.17}) and~(\ref{eq:2.18}) we obtain
+\begin{equation}
+I_1(E) = -(3/4\pi)D_{zz}\,\partial N(E)/\partial z.
+\label{eq:2.19}
+\end{equation}
+
+Consequently, the anisotropy of the cosmic rays is equal to
+\begin{equation}
+\delta_z = \frac{I_1}{I_0} = -\frac{3D_{zz}}{vN}\frac{\partial N}{\partial z} = -\frac{3D_{zz}}{v}\frac{1}{f_0}\frac{\partial f_0}{\partial z}.
+\label{eq:2.20}
+\end{equation}
+Here, $f_0$ is the isotropic part of the distribution function.
+
+Let us now define some quantities with which we have to deal in radio, X-ray, and gamma-ray astronomy. The intensity $I_\gamma$ and the photon flux $F_\gamma$ are defined in the same way as for particles. The differential intensity $J_\gamma(E_\gamma)$ and the differential energy flux $\Phi_\gamma(E_\gamma)$ are
+\begin{equation}
+J_\gamma(E_\gamma) = E_\gamma I_\gamma(E_\gamma), \qquad \Phi_\gamma(E_\gamma) = E_\gamma F_\gamma(E_\gamma), \qquad E_\gamma = h\omega_\gamma.
+\label{eq:2.21}
+\end{equation}
+
+Let us assume that in the volume element $\mathrm{d}V$ the source produces per unit of time emitted within the solid angle $\mathrm{d}\Omega$ with energies in the interval from $E_\gamma$ to $E_\gamma + \mathrm{d}E_\gamma \times \mathrm{d}V\,\mathrm{d}\Omega\,\mathrm{d}E_\gamma$ photons. The quantity $q(E_\gamma)$ is called the emissivity (for photons). The emissivity at a frequency~$\nu$, used in radio astronomy and sometimes also in the X-ray band, is related to $q$ in an obvious way:
+\begin{equation}
+\varepsilon_\nu\,\mathrm{d}\nu = E_\gamma q(E_\gamma)\,\mathrm{d}E_\gamma, \qquad \varepsilon_\nu = h^2\nu q \quad (h\nu = E_\gamma).
+\label{eq:2.22}
+\end{equation}
+
+In gamma-ray astronomy one even uses the emissivity $q_1$ of a single particle, the ``target'' (for instance, of atomic hydrogen, of an electron or of a soft photon in the source). Obviously, one has
+\begin{equation}
+q(E_\gamma) = q_1(E_\gamma)n(\bm{r}),
+\label{eq:2.23}
+\end{equation}
+where $n(\bm{r})$ is the density of the target particles in question, in the source or in the region characterised by the radius vector~$\bm{r}$.
+
+If the photons are generated by cosmic rays (or by any other particles) with an isotropic intensity $I(E)$, we have
+\begin{equation}
+q(E_\gamma)\,\mathrm{d}E_\gamma = n(\bm{r})q_1(E_\gamma)\,\mathrm{d}E_\gamma = n(\bm{r})\int_{E_\gamma}^\infty \sigma(E_\gamma,E)I(E)\,\mathrm{d}E,
+\label{eq:2.24}
+\end{equation}
+where
+\[
+\sigma(E_\gamma,E)\,\mathrm{d}E_\gamma = \mathrm{d}E_\gamma\int\sigma(E_\gamma,E,\Omega')\,\mathrm{d}\Omega'
+\]
+is the production cross section of photons (with energies in the interval from $E_\gamma$ to $E_\gamma + \mathrm{d}E_\gamma$) by a primary particle with energy~$E$, integrated over the emission angles.
+
+Let the source be at a distance~$R$ from the observer. Then, the flux of the emission from a source falling within the solid angle element $\mathrm{d}\Omega$ is equal to
+\begin{align}
+\mathrm{d}F_\gamma(E_\gamma) &= I_\gamma(E_\gamma)\,\mathrm{d}\Omega = \mathrm{d}\Omega \int_0^L \frac{q(E_\gamma)}{R^2}R^2\,\mathrm{d}R = \mathrm{d}\Omega\int_0^L q(E_\gamma)\,\mathrm{d}R; \nonumber\\
+I_\gamma(E_\gamma) &= \int q(E_\gamma)\,\mathrm{d}R = \tilde{N}(L)\int_{E_\gamma}^\infty\sigma(E_\gamma,E)I(E)\,\mathrm{d}E = \tilde{N}(L)q_1(E_\gamma),
+\label{eq:2.25}
+\end{align}
+where
+\[
+\tilde{N}(L) = \int_0^L n(R)\,\mathrm{d}R
+\]
+is the number of atoms (or other ``targets'' with which the photon-generating cosmic rays collide) along the line of sight; in this case, for simplicity the intensity $I(E)$ in (\ref{eq:2.25}) is assumed to be constant along the line of sight for the total size~$L$ of the source.
+
+For the full source, which corresponds to the solid angle~$\Omega$, we obtain
+\begin{equation}
+F_\gamma(E_\gamma) = \int_\Omega I_\gamma(E_\gamma)\,\mathrm{d}\Omega = \frac{1}{R^2}\int q(E_\gamma)\,\mathrm{d}V \approx \frac{\tilde{N}_V}{R^2}\,q_1(E_\gamma),
+\label{eq:2.26}
+\end{equation}
+where
+\[
+q_1(E_\gamma) = \int_{E_\gamma}^\infty \sigma(E_\gamma,E)I(E)\,\mathrm{d}E
+\]
+and
+\[
+\tilde{N}_V = R^2\int\tilde{N}(L)\,\mathrm{d}\Omega \approx \int N(\bm{r})\,\mathrm{d}V
+\]
+is the total number of particles (targets) in the source.
+
+\section{Brief summary of the data on cosmic rays on Earth}
+
+We shall give some basic information on cosmic rays observed on Earth. In the other chapters of this book this information will be greatly enhanced and refined.
+
+First of all, we must note that the energy spectrum of galactic cosmic rays at energies less than a few tens of GeV changes with variations in solar activity. This modulation effect becomes larger with increasing energy. Even at the minimum of solar activity, the intensity of the cosmic rays on Earth at nonrelativistic energies is substantially less than at the boundaries of the solar system. In the energy region $\epsilon_k \gtrsim 10$~GeV/nucleon solar modulation has little effect on the energy spectrum and even less on the relative abundance of nuclei.
+
+The most abundant elements in cosmic rays are the nuclei of hydrogen and helium. Their energy spectra are shown in Fig.~\ref{fig:2.1} (see also Refs.~[4, 5, 5a]). On the amount of heavier nuclei in cosmic rays we have detailed information only for particle energies up to $\epsilon_k < 10$~GeV/nucleon. In Fig.~\ref{fig:2.2} we give the relative abundance of nuclei with energies of 1--10~GeV/nucleon (see also Ref.~[3a]). For comparison we also show the abundance of the various elements in the solar system.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.65\textwidth]{fig_2_1}
+\caption{Spectra of cosmic rays on Earth~[3a].}
+\label{fig:2.1}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{fig_2_2}
+\caption{The relative abundance of elements in cosmic rays and in the solar system~[6, 7]. The dotted line in figure~b) gives the expected abundance of elements in cosmic rays when the composition of the sources is the same as the composition of the Sun.}
+\label{fig:2.2}
+\end{figure}
+
+The most important characteristic of the chemical composition, which can be seen clearly in Fig.~\ref{fig:2.2}, is the presence of a rather large flux of light or L nuclei (i.e., of Li, Be, and B), in spite of the on average insignificant quantities of these elements in nature. This feature, which is also true for other rare nuclei (for instance, for the nuclei ${}^2$H, ${}^3$He, F, K, Sc, V, etc.), suggests that the chemical composition of the cosmic rays is greatly changed while they travel through interstellar space, and, possibly, also in the sources (i.e., in the region of acceleration). The relative abundance of secondary nuclei (produced during the interaction of the cosmic rays with the interstellar gas) gives important information on the nature of the propagation of cosmic rays in the Galaxy.
+
+At present there are data on the energy spectra of various nuclei from hydrogen to iron up to energies of hundreds of GeV/nucleon (see Refs.~[8--8b]). It has been found that the fraction of secondary nuclei in the cosmic rays decreases with increasing energy (Fig.~\ref{fig:2.3}). Direct measurements of the intensity of protons and of helium nuclei give energies of the order of $\epsilon \sim 3\cdot 10^5$~GeV/nucleon~[5a]. For energies above $10^5$~GeV the spectra consist almost exclusively of data from extensive air showers. In view of the different methods of measuring the spectrum in different energy regions, and also in view of discrepancies in the experimental results, it is difficult to establish a unique cosmic-ray spectrum over the whole energy range of the particles that reach the Earth (the highest energy recorded is approximately $10^{20}$~eV).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\textwidth]{fig_2_3}
+\caption{The relative abundance of secondary B nuclei in cosmic rays~[9].}
+\label{fig:2.3}
+\end{figure}
+
+Apparently, for energies $E$ from approximately 10 to $10^6$~GeV the full cosmic-ray spectrum has a power-law behaviour with a constant exponent, so that $I_p(E) \sim E^{-\gamma_p}$, where $\gamma_p \approx 2.7$. At an energy $E \approx 3\cdot 10^6$~GeV a ``knee'' is observed in the spectrum; the spectrum becomes steeper~[9a]. The high-energy cosmic-ray spectrum from the data of various authors is given in Fig.~\ref{fig:2.4}, see Refs.~[10, 11].
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{fig_2_4}
+\caption{Summary of the data on the spectrum of high-energy cosmic rays~[11].}
+\label{fig:2.4}
+\end{figure}
+
+As a guide let us write down an approximate analytic expression for the total cosmic-ray spectrum:
+\begin{align}
+I_{c.r.}(> E) &= 1.0\,(E(\text{GeV}))^{-1.7}\;\text{particles/cm}^2\,\text{s}\,\text{sr} \quad\text{for}\quad 10\;\text{GeV} < E < 3\cdot 10^6\;\text{GeV}; \label{eq:2.27}\\
+I_{c.r.}(> E) &= 3\cdot 10^{-10}\,(E(\text{GeV})/10^6)^{-2.1}\;\text{particles/cm}^2\,\text{s}\,\text{sr} \quad\text{for}\quad E > 3\cdot 10^6\;\text{GeV}. \label{eq:2.28}
+\end{align}
+
+To determine the galactic cosmic-ray spectrum for energies $\epsilon_k \lesssim 10$~GeV/nucleon we have to take into account the effect of solar modulation. So far this problem has not been completely solved. As possible differential galactic spectra of protons and of helium nuclei let us give the expressions given in Ref.~[12]:
+\begin{align}
+I_p(E_k) &= 1.48\cdot(0.939 + E_k(\text{GeV}))^{-2.71}\;\text{(cm}^2\;\text{s}\;\text{sr}\;\text{GeV)}^{-1} \nonumber\\
+I_{\text{He}}(\epsilon_k) &= 0.13\cdot(0.939 + \epsilon_k(\text{GeV}))^{-2.84}\;\text{(cm}^2\;\text{s}\;\text{sr}\;\text{GeV/nucleon)}^{-1}
+\label{eq:2.29}
+\end{align}
+for $\epsilon_k \geq 80$~MeV/nucleon.
+
+The estimate obtained by using the spectrum of Fig.~\ref{fig:2.1} gives the value $w_{c.r.} \approx 0.5\;\text{eV/cm}^3 \approx 10^{-12}\;\text{erg/cm}^3$. For comparison, the energy density of the cosmic microwave radiation (the microwave radiation with temperature 3~K) in the Universe is $0.61\cdot 10^{-12}\;\text{erg/cm}^3$, the energy density of the total radiation of the stars in the galactic disc is approximately $0.7\cdot 10^{-12}\;\text{erg/cm}^3$, and the energy density of the galactic magnetic field is $10^{-12}\;\text{erg/cm}^3$ (for a field $H = 5\cdot 10^{-6}$~Oe).
+
+In 1979 the first positive measurements of the flux of antiprotons in cosmic rays were reported~[14, 15]. The ratio of the intensities $I_{\bar{p}}/I_p = (6.8 \pm 1.7)\cdot 10^{-4}$ for particle energies of 4.7--11.3~GeV was measured, see also \S6 in Chapter~III.
+
+As an illustration of the current uncertainties in determining the spectrum of galactic cosmic rays let us mention that in Ref.~[12a] the spectrum
+\begin{equation}
+I_p(E_k) = 1.93\cdot v/c\cdot(0.939 + E_k(\text{GeV}))^{-2.7}\;\text{(cm}^2\;\text{s}\;\text{sr}\;\text{GeV)}^{-1}
+\label{eq:2.30}
+\end{equation}
+is given for $E_k \geq 30$~MeV.
+
+The knee in the spectrum at $E \sim 10^6$~GeV is usually attributed to a change in the nature of the propagation of cosmic rays or, more precisely, to a decrease in the efficiency of confining particles of very high energies in the Galaxy~[9a, 13]. However, a change of the spectrum in the cosmic-ray sources themselves is not excluded, in particular, due to nuclear photodisintegration~[13a]. Apparently, the motion of cosmic rays in interstellar space in the energy interval from a few hundreds of MeV/nucleon to $10^6$~GeV/nucleon is regulated by the same mechanism.
+
+At present there is no reason to assume that the relative abundance of protons and of heavy nuclei in cosmic rays changes significantly over the whole region of accessible energies. However, there is some variation in the composition. The question of the composition of cosmic rays of high energies requires a more detailed theoretical and experimental investigation, see the discussion in Refs.~[16--16b].
+
+The total energy density of the cosmic rays is mainly determined by the contribution of the particles with energies from tens of MeV/nucleon to a few tens of GeV/nucleon. Therefore, to calculate the value of $w_{c.r.}$ from direct data on the intensity of particles on Earth we have to take into account the effect of solar modulation. The estimate obtained by using the spectrum of Fig.~\ref{fig:2.1} gives the value $w_{c.r.} \approx 0.5\;\text{eV/cm}^3 \approx 10^{-12}\;\text{erg/cm}^3$.
+
+The electron component of the cosmic rays is investigated in less detail than the proton--nuclear component. The energy region up to 1~GeV is especially sensitive to processes on the Sun and in the solar system; here, the spectrum is rather complicated and varies over time in conjunction with solar activity. In Fig.~\ref{fig:2.5} we give a summary of the data on the electron spectrum. At a given energy, let us say, $E \sim 1$--3~GeV, the electron intensity in cosmic rays is of the order of 1\% of the proton intensity, i.e., the energy density of the electron component is $w_e \approx 10^{-2}w_{c.r.} \approx 10^{-14}\;\text{erg/cm}^3$. The total spectrum of electrons with energies $5\;\text{GeV} < E < 100$~GeV is given approximately by
+\begin{equation}
+I_e(> E) = 1.5\cdot 10^{-2}(E(\text{GeV}))^{-2}\;\text{particles/cm}^2\;\text{s}\;\text{sr}.
+\label{eq:2.31}
+\end{equation}
+
+The maximum energy recorded for electrons in cosmic rays is about $2\cdot 10^3$~GeV~[17a].
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.55\textwidth]{fig_2_5}
+\caption{The spectrum of the electron component of cosmic rays~[17]. The shaded area shows the intensities measured in periods of minimum modulation of cosmic rays (1965--1977). The solid curve is the assumed electron spectrum in interstellar space.}
+\label{fig:2.5}
+\end{figure}
+
+In most papers electrons and positrons are not distinguished. Therefore, by the electron component of cosmic rays we mean both electrons and positrons. For energies of the order of $E \sim 1$~GeV the positron abundance is about 10\% of that of electrons. In Fig.~\ref{fig:2.6} we give the data on positrons obtained by various authors. To improve the model of the propagation of cosmic rays in the Galaxy, the part of the spectrum of positrons with energies $E > 1$~GeV is especially important. Unfortunately, the determination of the positron spectrum in this region is still rather unreliable.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{fig_2_6}
+\caption{The relative abundance of positrons in cosmic rays~[17].}
+\label{fig:2.6}
+\end{figure}
+
+Finally, let us give some data on the anisotropy of cosmic rays on Earth. By means of measurements on Earth we can obtain reliable information on the anisotropy of cosmic rays in the Galaxy only for particles with energies above 500--1000~GeV, since the motion of particles with less energy is highly distorted by the magnetic field of the solar system. The results of the anisotropy measurements (the amplitude of the first spherical harmonic and its phase, i.e., the direction at maximum intensity) are given in Fig.~\ref{fig:2.7}~[10]. Nowadays there are data on the value of the second and even on the third~[19, 19a] harmonic of the angular distribution of the intensity of cosmic rays.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{fig_2_7}
+\caption{The amplitude $\delta$ of the anisotropy of the cosmic rays and its phase~[10].}
+\label{fig:2.7}
+\end{figure}
+
+\section{The main parameters of the interstellar medium}
+
+A large part of the present book is devoted to a discussion of questions connected with the propagation of cosmic rays in interstellar space. In a sense the cosmic rays themselves are part of the interstellar medium. Therefore, it is useful to give a brief r\'esum\'e of the data on the interstellar medium and to present typical average values for the gas density~$n$, for the temperature~$T$, for the parameters of interstellar turbulence, and for the magnetic field~$\bm{H}$. A systematic discussion of the current status of the physics of the interstellar medium can be found in the books Refs.~[18, 20, 21] and in the review papers Refs.~[22--24].
+
+The main features of the presently adopted model of the interstellar medium are its nonstationarity and the large range of its physical conditions. Frequent supernova explosions give rise to a hot ($T \sim 10^6$~K) dilute ($n \sim 3\cdot 10^{-3}\;\text{cm}^{-3}$) gas beyond the shock-wave fronts in the expanding envelopes. This gas does not manage to cool significantly before the next explosion of a nearby supernova. The hot gas evaporates the outer layers of neighbouring clouds forming coronas of the clouds or the so-called thermal intercloud medium. The reverse process is the formation of new clouds. As a result we can distinguish the following principal phases of the interstellar gas~[24]: a hot gas ($n \sim 3\cdot 10^{-3}\;\text{cm}^{-3}$, $T \approx 10^6$~K, occupying a fraction $f \approx 0.2$--0.8 of the volume in the galactic disc), the thermal intercloud medium ($n \approx 0.1\;\text{cm}^{-3}$, $T \approx 10^4$~K, and $f \approx 0.2$--0.8), clouds of atomic hydrogen ($n \approx 40\;\text{cm}^{-3}$, $T \approx 100$~K, and $f \approx 0.03$), and molecular clouds ($n \approx 200\;\text{cm}^{-3}$, $T \approx 10$~K, and $f \approx 3\cdot 10^{-3}$). In a radius of 500~pc around the Sun the average density of atomic hydrogen is approximately $n \approx 0.85\;\text{cm}^{-3}$. The scale height for the distribution of clouds of atomic hydrogen above the galactic plane is equal to $h_{1/2} = 120$~pc for galactocentric distances of $R \lesssim 10$~kpc; for $R > 10$~kpc the thickness of the gaseous disc increases. For the neutral intercloud gas the value is $h_{1/2} = 200$--300~pc. In Fig.~\ref{fig:2.8} we show the radial distribution along the galactic disc. Apparently, its total mass amounts to $2\cdot 10^9\,M_\odot$ ($M_\odot = 2\cdot 10^{33}$~g). The average density of hydrogen nuclei in the galactic disc is $n \approx 1\;\text{cm}^{-3}$.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{fig_2_8}
+\caption{Radial distributions along the galactic disc of the density of atomic hydrogen $n_{\text{HI}}$ and of molecular hydrogen $n_{\text{H}_2}$ (we assume that the total thickness of the disc of molecular hydrogen is $d = 100$~pc; for atomic hydrogen we have taken $d = 240$~pc for $R \leq 9.5$~kpc and $d = 240\;\text{pc} + 100((R-9.5\;\text{kpc})/1\;\text{kpc})$~pc for $R \geq 9.5$~kpc)~[25a], and of supernova remnants (in arbitrary units)~[25].}
+\label{fig:2.8}
+\end{figure}
+
+A characteristic feature of our Galaxy is its spiral structure. Almost all the young hot stars are concentrated in the spiral arms. Apparently, they also contain a large part of the interstellar gas of the Galaxy. The widths of the spiral arms in the galactic plane are several hundreds of parsec.
+
+Comparatively recently it was found that a considerable part of the mass of the interstellar gas is concentrated in clouds of molecular hydrogen. In the region of 2~kpc from the Sun, it appears that 30--50\% of the total mass of the gas is in molecular form. A strong concentration of galactic H$_2$ clouds is observed in the belt 4~kpc $\lesssim R \lesssim 8$~kpc from the galactic centre, where about $3\cdot 10^3$ clouds are found with a mass of the order of $5\cdot 10^5\,M_\odot$ each, with a temperature $T \sim 10$~K, and a density $n_{\text{H}_2} \approx 300\;\text{cm}^{-3}$~[27]. At distances of $R \approx 5$~kpc approximately 90\% of all the interstellar medium is concentrated in molecular clouds. The total mass of molecular hydrogen in the Galaxy in the region 2~kpc $< R < 16$~kpc is of the order of $2\cdot 10^9\,M_\odot$~[28]. The scale height for the distribution of giant molecular clouds above the galactic plane is $h_{1/2} \approx 60$~pc; the radial distribution of the hydrogen density is given in Fig.~2.8.
+
+So far we have been concerned with the distribution of gas in the galactic disc, i.e., within distances of a few hundred parsecs from the galactic plane. There is also gas at greater distances, in the galactic halo. It is sufficient to say that the scale height for a hot gas in the gravitational field of the stars is $h_{1/2} \sim 2(T/10^6\;\text{K})$~kpc. Therefore, the hot gas present in the disc should penetrate into the halo. There is also direct evidence of the presence of an extensive gaseous halo (see Ref.~[29]). Here we mention the data on the absorption lines in the spectra of the quasar \textit{3C273} and of some stars in the halo~[30] and in the spectra of stars of the \textit{Large and Small Magellanic Clouds}~[31, 32]. They suggest the existence of gas with a total mass of approximately 2\% of the mass of the gas in the disc at distances up to 10--15~kpc from the galactic plane. In the halo both highly ionised gas with a temperature of the order of $T \sim 10^5$~K and neutral gas have been detected. Possibly, the latter had at first a high temperature and has risen to the halo due to upward pressure. Here, it cools and condenses, and falls back towards the galactic plane~[32a]. It is not excluded that the halo also contains hotter gas with a temperature $T \sim 10^6$~K. In this case a gas flow of the type of the galactic wind may result (see the discussion in \S11 of Chapter~III).
+
+Observations in the radio, optical, and ultraviolet regions reveal an appreciable random motion of the interstellar medium~[22, 33, 38a]. The maximum scale of this motion is $L_t \sim 10^2$~pc. One observes random motion of clouds with root-mean-square velocities $u_t \approx 8$~km/s (cold clouds with a temperature $T \approx 50$--100~K) and even with $u_t \approx 15$~km/s (clouds with a temperature $T \sim 300$~K)~[34, 35]. Apparently, the latter are situated mainly inside extended envelopes of supernovae. In the intercloud medium there occurs turbulent motion with the parameters $L_t \sim 5$--7~pc and $u_t \sim 12$~km/s. The velocity $u_t$ is close to the velocity of sound. The estimated value of the energy dissipation in turbulent motion is $q \sim 3\cdot 10^{-26}\;\text{erg/cm}^3$\,s~[36, 37]. The total energy density of the random motion in the interstellar medium is of the order of 1~eV/cm$^3$.
+
+Turbulent motion has also been observed in isolated compact galactic objects, in particular, in molecular clouds, in isolated nebulae, in supernova remnants, etc. For a review of the existing theoretical and experimental results on random inhomogeneities in the interstellar medium see Refs.~[38, 38a].
+
+Apparently, supernovae are the main source of heating of the interstellar gas and of the motion in the gaseous disc of the Galaxy. In supernova explosions at least 10\% of the total energy released goes into the kinetic energy of motion of the interstellar gas. For an average explosion energy $U = 3\cdot 10^{50}$~erg, an explosion frequency in the Galaxy of $\nu_{\text{sn}} = 1/30$~year, and a disc volume of $3\cdot 10^{66}\;\text{cm}^3$ we obtain for the average release of energy in the form of kinetic energy of the gas the value $q > 10^{-26}\;\text{erg/cm}^3$\,s. In the halo there are approximately 30 times fewer supernova explosions than in the disc. However, the fraction of their energy which transforms into mechanical motion of the medium is much larger, since with a low density of the surrounding gas the supernova envelope reaches a pressure equilibrium with this gas before a considerable fraction of the energy of the supernova is converted into radiation. The expanding H\,II regions and the stellar wind, emitted by young stars, can also provide a release of energy into the interstellar medium which is comparable with supernovae. There are yet two more sources, the accretion of intergalactic gas onto the Galaxy and the differential rotation of the galactic disc.
+
+The nonuniform spatial distribution of supernovae in the galactic disc is important. Successive explosions of supernovae within a single OB association of stars lead to the formation of superbubbles with dimensions of 100--1000~pc and with a total release of mechanical energy of approximately $10^{54}$~erg. In the Galaxy such bubbles may be formed with a frequency of the order of $10^{-4}$ per year and they live for about $10^7$~years each. In them we should expect an enhanced level of turbulence (in particular, in the form of a number of shock waves).
+
+The propagation of cosmic rays in the Galaxy is mainly regulated by the magnetic field. Therefore the determination of the magnitude and the structure of the galactic magnetic field is of paramount importance for clarifying the nature of the motion of cosmic rays. It is also necessary for interpreting the data on galactic synchrotron radio emission. The methods of investigating the interstellar magnetic field and the results of the investigation can be found in the review papers in Refs.~[20, 26, 39--41]. The magnetic force lines of the regular field lie in the galactic plane and run approximately along the spiral arms. The average value of the regular field is $H = 2$--$3\cdot 10^{-6}$~Oe. Within a few hundred parsecs from the Sun the direction of the field lines has the galactic coordinates $l \approx 45^\circ$, $b \approx 0^\circ$. On a scale of a few kiloparsecs the direction of the average field has the coordinates $l \approx 90$--$100^\circ$, $b \approx 0^\circ$. There is also an irregular random component of the galactic magnetic field with a basic scale $L \approx 30$--300~pc. Apparently, the field of the random component is somewhat larger than the field of the regular component: $\sqrt{\langle\delta H^2\rangle}/H \approx 1$--3~[26, 39, 42--44]. The spectrum of the inhomogeneities of the magnetic field at lesser scales is not known. In addition, for clarifying the nature of the propagation of cosmic rays in the interstellar medium it is absolutely necessary to know the spectrum of the random magnetic field up to inhomogeneities of size $\lambda \sim 10^{11}$--$10^{12}$~cm, which is very small on a galactic scale (for more details see Chapter~IX). The existing observational data~[38] show that the spectrum of inhomogeneities may be the same for the density of the gas and for the magnetic field, and that it is close to a Kolmogorov spectrum in the whole interval of scales $10^{12}\;\text{cm} \lesssim \lambda \lesssim 100$~pc.
+
+The presence of substantial nonthermal radio emission at high galactic latitudes points to the existence of a magnetic field which is comparable in magnitude to the field in the galactic disc, up to distances of a few kiloparsecs from the galactic plane and possibly up to 10~kpc.
+
+%% ============================================================
+%% CHAPTER III

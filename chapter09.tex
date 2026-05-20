@@ -1,0 +1,1720 @@
+\chapter{Propagation of Cosmic Rays in the Interstellar Medium}
+
+% Source book page 387
+\section{Introduction}
+
+The propagation of fast charged particles in the interstellar medium is mainly determined by their interaction with the magnetic and electric fields in the cosmic plasma. The effective confinement and mixing of cosmic rays in the Galaxy and their diffusion may in theory be due to the following causes:
+
+1) the stochastic structure of the galactic magnetic field and large-scale inhomogeneities in it [1, 2, 37];
+
+2) scattering of the particles by small-scale turbulence;
+
+3) instabilities of the anisotropic distributions of relativistic particles in the interstellar plasma [3, 4];
+
+4) instabilities of the galactic disc, which is the system comprising the interstellar gas, the magnetic field, and the cosmic rays, and which is kept in equilibrium in the final instance by the gravitational field of the stars [5]. Below we shall discuss these possibilities.
+
+We note that the distinction between the processes responsible for the isotropy of the cosmic rays, which form the main topic of the present chapter, and the processes of acceleration of cosmic rays (see Chapter X) is often very arbitrary. Therefore, there is some overlap in the material of these two chapters.
+
+The propagation of cosmic rays in the interstellar medium is discussed in detail in the review papers Refs. [4--6, 21a]. Also, the reviews Refs. [7--11] and the book Ref. [11a] are devoted to the kinetics of relativistic particles in the cosmic plasma. In these references it is mainly the propagation in the interplanetary medium that is discussed. Much useful material can be found in Refs. [12, 13]. Related problems are encountered in geophysics.
+
+\section{Scattering of fast particles in a weakly turbulent magnetoactive plasma}
+
+One of the main properties of a plasma is that in it various types of oscillations and waves easily build up. In the interstellar medium also there are turbulent pulsations and various waves. The cosmic-ray particles must interact with these pulsations and waves; they scatter on them, and change their energy. In some cases the
+
+% Source book page 388
+scattering may lead to effective diffusion of the particles and, in the final analysis,
+make the cosmic rays isotropic and diffuse them in space.
+
+In \S\S 2--5 we consider the scattering of fast particles for a given spectrum of waves
+and inhomogeneities. It is not always possible to formulate such a problem; the
+fast particles themselves may change substantially the dispersive properties of the
+plasma and, in particular, cause instabilities that excite new waves or, conversely,
+lead to their damping. Such collective (plasma) effects arising in the propagation
+of cosmic rays in the interstellar medium are discussed in \S 6.
+
+For given electric field $\vec{\mathcal{E}}$ and magnetic field $\boldsymbol{H}$ the momentum distribution
+$f(t, \boldsymbol{r}, \boldsymbol{p})$ of cosmic-ray particles is determined from the kinetic equation
+\begin{equation*}
+\frac{\partial f}{\partial t} + (\boldsymbol{v} \cdot \nabla) f + Ze \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H} \right) \cdot \frac{\partial f}{\partial \boldsymbol{p}} = 0.
+\tag{9.1}
+\end{equation*}
+Here, $Ze$ is the charge of the particle. The normalisation of the function $f$ is such
+that the integral
+\begin{equation*}
+N(t, \boldsymbol{r}) = \int \mathrm{d}^3 p \, f(t, \boldsymbol{r}, \boldsymbol{p})
+\tag{9.2}
+\end{equation*}
+gives the particle density; in (9.1) collisions are not taken into account.
+
+In the following we shall use the usual procedure of the quasilinear approxima-
+tion, which is well known from plasma physics [14--18]. Let us separate the fields
+into their average values and fluctuations corresponding to an ensemble of waves
+with random phases:
+\begin{equation*}
+\boldsymbol{H} = \boldsymbol{H}_0 + \boldsymbol{H}_1, \quad \langle \boldsymbol{H} \rangle = \boldsymbol{H}_0, \quad \langle \boldsymbol{H}_1 \rangle = 0, \quad \langle \vec{\mathcal{E}} \rangle = 0.
+\tag{9.3}
+\end{equation*}
+The angular brackets denote averaging over the ensemble of waves (i.e., over suffi-
+ciently rapid pulsations). It is assumed that in view of the high conductivity of the
+medium the average electric field is equal to zero (here, we assume that there is no
+large-scale motion in the medium).
+
+In the distribution function we also distinguish a fluctuating part
+\begin{equation*}
+f = \langle f \rangle + f_1, \quad \langle f_1 \rangle = 0.
+\tag{9.4}
+\end{equation*}
+
+Averaging Eq. (9.1) over the ensemble of waves we obtain
+\begin{equation*}
+\frac{\partial \langle f \rangle}{\partial t} + (\boldsymbol{v} \cdot \nabla) \langle f \rangle + \frac{Ze}{c} (\boldsymbol{v} \times \boldsymbol{H}_0) \cdot \frac{\partial \langle f \rangle}{\partial \boldsymbol{p}} = -Ze \left\langle \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_1 \right) \cdot \frac{\partial f_1}{\partial \boldsymbol{p}} \right\rangle.
+\tag{9.5}
+\end{equation*}
+
+Subtracting (9.5) from (9.1) we arrive at the equation
+\begin{equation*}
+\begin{split}
+\frac{\partial f_1}{\partial t} &+ (\boldsymbol{v} \cdot \nabla) f_1 + \frac{Ze}{c} (\boldsymbol{v} \times \boldsymbol{H}_0) \cdot \frac{\partial f_1}{\partial \boldsymbol{p}} = -Ze \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_1 \right) \cdot \frac{\partial \langle f \rangle}{\partial \boldsymbol{p}} \\
+&- Ze \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_1 \right) \cdot \frac{\partial f_1}{\partial \boldsymbol{p}} + Ze \left\langle \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_1 \right) \cdot \frac{\partial f_1}{\partial \boldsymbol{p}} \right\rangle.
+\end{split}
+\tag{9.6}
+\end{equation*}
+
+% Source book page 389
+
+Assuming that the amplitude of the waves is small (this implies that $f_1 \ll \langle f \rangle$),
+we can neglect the last two terms on the right-hand side of Eq. (9.6) and we arrive
+at an equation for $f_1$:
+\begin{equation*}
+\frac{\partial f_1}{\partial t} + (\bm{v} \cdot \nabla) f_1 + \frac{Ze}{c} (\bm{v} \times \bm{H}_0) \cdot \frac{\partial f_1}{\partial \bm{p}} = -Ze \left( \vec{\mathcal{E}} + \frac{\bm{v}}{c} \times \bm{H}_1 \right) \cdot \frac{\partial \langle f \rangle}{\partial \bm{p}}.
+\tag{9.7}
+\end{equation*}
+We can present its solution in the form
+\begin{equation*}
+f_1(t, \bm{r}, \bm{p}) = - \int_{-\infty}^t \mathrm{d}t' \, Ze \left( \vec{\mathcal{E}} + \frac{\bm{v}}{c} \times \bm{H}_1 \right) \cdot \frac{\partial \langle f \rangle}{\partial \bm{p}},
+\tag{9.8}
+\end{equation*}
+where the integration is over the trajectories of the particle in the field $\bm{H}_0$. These
+trajectories are characteristic solutions of the differential equation (9.7).
+
+By means of Eqs. (9.8) and (9.5) we obtain a closed expression for the averaged
+distribution function
+\begin{equation*}
+\begin{aligned}
+\frac{\partial \langle f \rangle}{\partial t} &+ (\bm{v} \cdot \nabla) \langle f \rangle + \frac{Ze}{c} (\bm{v} \times \bm{H}_0) \cdot \frac{\partial \langle f \rangle}{\partial \bm{p}} \\
+&= Z^2 e^2 \left\langle \left( \vec{\mathcal{E}} + \frac{\bm{v}}{c} \times \bm{H}_1 \right) \cdot \frac{\partial}{\partial \bm{p}} \int_{-\infty}^t \mathrm{d}t' \, \left( \vec{\mathcal{E}} + \frac{\bm{v}}{c} \times \bm{H}_1 \right) \cdot \frac{\partial \langle f \rangle}{\partial \bm{p}} \right\rangle.
+\end{aligned}
+\tag{9.9}
+\end{equation*}
+The right-hand side of Eq. (9.9) determines the slow variation of the distribution
+function $\langle f \rangle$ due to the averaged action of the ensemble of the weak random fields
+$\vec{\mathcal{E}}$ and $\bm{H}_1$.
+
+Let $\bm{H}_0$ be a uniform magnetic field directed along the $z$ axis, and the fields $\vec{\mathcal{E}}$
+and $\bm{H}_1$ are superpositions of fields of waves with random phases. In this case it is
+convenient to use the Fourier transforms in the space coordinates:
+\begin{equation*}
+\begin{aligned}
+\vec{\mathcal{E}}(t, \bm{r}) &= \sum_\alpha \int \mathrm{d}^3 k \, e^{-i\omega^\alpha(\bm{k})t + i\bm{k} \cdot \bm{r}} \vec{\mathcal{E}}^\alpha(\bm{k}), \\
+\bm{H}_1(t, \bm{r}) &= \sum_\alpha \int \mathrm{d}^3 k \, e^{-i\omega^\alpha(\bm{k})t + i\bm{k} \cdot \bm{r}} \bm{H}_1^\alpha(\bm{k}).
+\end{aligned}
+\tag{9.10}
+\end{equation*}
+The summation is over the various kinds of waves in the plasma. The normal mode
+of a wave of each type is determined by the dispersion relation
+\begin{equation*}
+\omega = \omega^\alpha(\bm{k}).
+\tag{9.11}
+\end{equation*}
+The fields $\vec{\mathcal{E}}$ and $\bm{H}_1$ are related by the Maxwell equation
+\begin{equation*}
+\mathrm{rot} \, \vec{\mathcal{E}} = - \frac{1}{c} \frac{\partial \bm{H}_1}{\partial t}.
+\tag{9.12}
+\end{equation*}
+By this $\bm{H}_1(\bm{k})$ can be expressed in terms of $\vec{\mathcal{E}}^\alpha(\bm{k})$:
+\begin{equation*}
+\bm{H}_1^\alpha(\bm{k}) = \frac{c}{\omega^\alpha(\bm{k})} (\bm{k} \times \vec{\mathcal{E}}^\alpha(\bm{k})).
+\tag{9.13}
+\end{equation*}
+
+% Source book page 390
+For details of the propagation of waves in a magnetoactive plasma see, for instance,
+Ref. [19].
+
+Let us introduce the cylindrical coordinates $p_{\parallel}$, $p_{\perp}$, and $\varphi$ in momentum space
+($\boldsymbol{p} \cdot \boldsymbol{H}_{0} = p_{\parallel} H_{0}$).
+
+In the problems that we are considering the gyrofrequency $\omega_{H} = ZeHc/E$ ($E$ is
+the total energy of the particle, $E^{2} = p^{2}c^{2} + m^{2}c^{4}$) is usually so large that during
+the time $1/\omega_{H}$ the action of the random fields $\vec{\mathcal{E}}$ and $\boldsymbol{H}_{1}$ has little influence on the
+motion of fast particles. Therefore, we can use the distribution function averaged
+over the angle $\varphi$
+\begin{equation*}
+\overline{f}(t, \boldsymbol{r}, p_{\parallel}, p_{\perp}) = \frac{1}{2\pi} \int_{0}^{2\pi} d\varphi \, \langle f(t, \boldsymbol{r}, p_{\parallel}, p_{\perp}, \varphi) \rangle. \tag{9.14}
+\end{equation*}
+
+More precisely, in first order in $1/\omega_{H}$ Eq. (9.9) has the form
+\begin{equation*}
+\frac{Ze}{c} (\boldsymbol{v} \times \boldsymbol{H}_{0}) \cdot \frac{\partial \langle f \rangle}{\partial \boldsymbol{p}} = 0, \tag{9.15}
+\end{equation*}
+or in other variables
+\begin{equation*}
+-\omega_{H} \frac{\partial \langle f \rangle}{\partial \varphi} = 0. \tag{9.16}
+\end{equation*}
+
+From this it follows that in first order the distribution function should not depend
+on the angle $\varphi$, i.e., $\langle f \rangle \approx \overline{f}$. In second order, $\langle f \rangle = \overline{f} + \Delta f(\varphi)$ ($\Delta f \ll \overline{f}$), Eq. (9.9)
+takes the form
+\begin{align}
+\frac{\partial \overline{f}}{\partial t} &+ (\boldsymbol{v} \cdot \nabla) \overline{f} - \omega_{H} \frac{\partial \Delta f}{\partial \varphi} \nonumber \\
+&= Z^{2}e^{2} \left\langle \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_{1} \right) \cdot \frac{\partial}{\partial \boldsymbol{p}} \int_{-\infty}^{t} dt' \, \left( \vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}_{1} \right) \cdot \frac{\partial f}{\partial \boldsymbol{p}} \right\rangle. \tag{9.17}
+\end{align}
+
+Averaging the last equation over the angle $\varphi$ and taking into account the peri-
+odicity of the function $\Delta f(\varphi)$, we arrive at the following equation for $\overline{f}$ (see Refs.
+[17, 20] for more details):
+\begin{align}
+\frac{\partial \overline{f}}{\partial t} + &v_{\parallel} \frac{\partial \overline{f}}{\partial z} = \pi Z^{2}e^{2} \nonumber \\
+&\times \sum_{\alpha} \int d^{3}k \sum_{s=-\infty}^{\infty} \left\langle \left[ \mathcal{E}_{\parallel}^{\alpha} J_{s} \widehat{\mathcal{P}}_{\parallel}^{\alpha} + \mathcal{E}_{\perp}^{\alpha} \widehat{\mathcal{P}}_{\perp}^{\alpha} + \frac{\mathcal{E}_{\perp}^{\alpha}}{p_{\perp}} \left( 1 - \frac{k_{\parallel} v_{\parallel}}{\omega^{\alpha}(\boldsymbol{k})} \right) - \frac{\mathcal{E}_{\parallel}^{\alpha}}{p_{\perp}} \frac{v_{\parallel}}{v_{\perp}} \frac{s\omega_{H}}{\omega^{\alpha}(\boldsymbol{k})} J_{s} \right]^{*} \right. \nonumber \\
+&\times \delta(\omega^{\alpha}(\boldsymbol{k}) - k_{\parallel} v_{\parallel} - s\omega_{H}) [ \mathcal{E}_{\parallel}^{\alpha} J_{s} \widehat{\mathcal{P}}_{\parallel}^{\alpha} + \mathcal{E}_{\parallel}^{\alpha} \widehat{\mathcal{P}}_{\perp}^{\alpha} ] \Big\rangle \overline{f}. \tag{9.18}
+\end{align}
+
+Here we have
+\begin{equation*}
+\widehat{\mathcal{P}}_{\parallel}^{\alpha} = \frac{\partial}{\partial p_{\parallel}} - \frac{s\omega_{H}}{\omega^{\alpha}(\boldsymbol{k})} \frac{1}{v_{\perp}} \left( v_{\perp} \frac{\partial}{\partial p_{\parallel}} - v_{\parallel} \frac{\partial}{\partial p_{\perp}} \right),
+\end{equation*}
+
+% Source book page 391
+
+\[
+\widehat{\mathcal{P}}_{\perp}^{\alpha} = \frac{\partial}{\partial p_{\perp}} + \frac{k_{\parallel}}{\omega^{\alpha}(\boldsymbol{k})} \left( v_{\perp} \frac{\partial}{\partial p_{\parallel}} - v_{\parallel} \frac{\partial}{\partial p_{\perp}} \right),
+\]
+\[
+\mathcal{E}_{\perp}^{\alpha} = \tfrac{1}{2} ( \mathcal{E}_{\mathrm{R}}^{\alpha}(\boldsymbol{k}) \mathrm{e}^{\mathrm{i}\psi} J_{s+1} + \mathcal{E}_{\mathrm{L}}^{\alpha}(\boldsymbol{k}) \mathrm{e}^{-\mathrm{i}\psi} J_{s-1} ),
+\]
+\[
+\mathcal{E}_{\mathrm{L},\mathrm{R}}^{\alpha}(\boldsymbol{k}) = \mathcal{E}_{x}^{\alpha}(\boldsymbol{k}) \pm \mathrm{i} \mathcal{E}_{y}^{\alpha}(\boldsymbol{k}),
+\]
+and
+\[
+\mathcal{E}_{\parallel}^{\alpha}(\boldsymbol{k}) = \mathcal{E}_{z}^{\alpha}(\boldsymbol{k})
+\]
+is the component of the field $\vec{\mathcal{E}}^{\alpha}$ along the uniform field $\boldsymbol{H}_{0}$, $\psi$ is the azimuthal angle of the wave vector $\boldsymbol{k}$, and $J_{s} = J_{s}(k_{\perp}v_{\perp}/\omega_{H})$ is a Bessel function of order $s$.
+
+Let us discuss some properties of Eq. (9.18), which describes the diffusion of the particles in momentum space. Our main problem in this and the following sections is to calculate the effective scattering frequency of the particles on waves and to derive an equation for the difusion of cosmic rays in space. The most important feature of the interaction of the particles with the waves is its resonance character; the particles are scattered by the waves under the condition
+\begin{equation*}
+\omega^{\alpha}(\boldsymbol{k}) - k_{\parallel}v_{\parallel} - s\omega_{H} = 0
+\tag{9.19}
+\end{equation*}
+with $s = 0, \pm 1, \dots$; this is clear in view of the corresponding $\delta$ function in (9.18).
+
+In fact the relation (9.19) states that the frequency of the wave (with the Doppler effect taken into account) is a multiple of the frequency of the cyclotron rotation of the particle in the regular magnetic field $\boldsymbol{H}_{0}$.
+
+Usually it is convenient to consider two limiting cases. If the wavelength is much less than the Larmor radius of the particle in the regular magnetic field, then we may assume that during the interaction the particles move in a straight line and that the regular field $\boldsymbol{H}_{0}$ does not affect the scattering process. More precisely, the condition of nonmagnetisation of the particles is:
+\begin{equation*}
+k_{\perp}v_{\perp}/\omega_{H} \gg 1.
+\tag{9.20}
+\end{equation*}
+In this case the interaction is determined by a large number of closely spaced harmonics at the values $s \sim k_{\perp}v_{\perp}/\omega_{H}$ (this follows from the properties of the Bessel function, see Ref. [16]). The condition (9.19) comes down to the Cherenkov resonance condition$^{*}$
+\begin{equation*}
+\omega^{\alpha}(\boldsymbol{k}) = \boldsymbol{k} \cdot \boldsymbol{v}.
+\tag{9.21}
+\end{equation*}
+
+In the opposite limiting case
+\begin{equation*}
+k_{\perp}v_{\perp}/\omega_{H} \ll 1
+\tag{9.22}
+\end{equation*}
+the particles are magnetized. The interaction takes place mainly at the zeroth or first (depending on the polarisation of the wave) harmonics $s = 0, \pm 1$. For the
+
+\footnoterule
+$^{*}$To avoid misunderstanding let us note that in a different context one also speaks often of a Cherenkov resonance (in a magnetic field) in the case of a resonance at the zeroth harmonic $s = 0$, i.e., for the condition $\omega^{\alpha}(\boldsymbol{k}) = k_{\parallel}v_{\parallel}$.
+
+% Source book page 392
+components $\mathcal{E}^\alpha_\parallel \neq 0$ of the field of the wave we have the value $s = 0$ and the resonance condition has the form
+\begin{equation*}
+\omega^\alpha(k) = k_\parallel v_\parallel.
+\tag{9.23}
+\end{equation*}
+For the components $\vec{\mathcal{E}}^\alpha_\perp \neq 0$ we have the values $s = \pm 1$ and
+\begin{equation*}
+\omega^\alpha(k) - k_\parallel v_\parallel \mp \omega_H = 0
+\tag{9.24}
+\end{equation*}
+(the different signs correspond to the different circular polarisations $\mathcal{E}^\alpha_{\mathrm{L}}$ or $\mathcal{E}^\alpha_{\mathrm{R}}$, see the definition (9.18)).
+
+We note that with this definition the degree of magnetisation of the particles depends on the scale with which the Larmor radius $r_H = v/|\omega_H|$ of the particle is compared. Obviously, above we have to compare with the wavelength $\lambda = 2\pi/k$. As a function of the wavelength and the energy of the particles in question it is possible to satisfy both the inequalities (9.20) and (9.22). At the same time, as follows from observations (see Chapter III), in the case of the propagation of cosmic rays in the interstellar medium the condition $r_H \ll l$ is fulfilled, where $l$ is the characteristic length at which the particles scatter by an angle of order unity. Thus, for a proton with kinetic energy $E_k \approx 1\,\mathrm{GeV}$ we have the values $r_H \approx 10^{12}\,\mathrm{cm}$ and $l \approx 10^{18}\,\mathrm{cm}$. As will be clear from the following, the inequality $r_H \ll l$ automatically arises in the theory of the scattering of fast particles in a medium with weak magnetohydrodynamic turbulence, so that in this sense cosmic-ray particles are magnetized up to energies $E \gtrsim 10^6\,\mathrm{GeV}$.
+
+In the conditions of the interstellar medium for particles of energies that are of interest to us, larger than a few hundred MeV, the interaction with Langmuir waves, ion-acoustic waves, whistler waves, and short magnetohydrodynamic waves (with a wavelength $\lambda \ll 2\pi r_H$) takes place mainly via the Cherenkov resonance (9.21). The effective scattering rate of ultrarelativistic particles on these waves decreases with increasing energy as $E^{-2}$ (for more details see Ref.~[21]). Therefore, in the interstellar medium this scattering cannot play a large role. Indeed, one observes only a weak energy dependence of the escape time of cosmic rays from the Galaxy, $T \propto E^{-\mu}$, $\mu = 0.3\text{--}0.7$ (see Chapter III), and, consequently, there is no scattering with a rate proportional to $E^{-2}$.
+
+In scattering on magnetohydrodynamic waves of wavelength $\lambda \sim 2\pi r_H$ the situation is different. The energy dependence of the effective scattering rate is not universal and is determined by the form of the spectrum of the waves. Therefore, we shall discuss this case in more detail.
+
+For simplicity we shall assume (although this is not always true in the conditions of the interstellar medium) that the velocity of sound $v_s = \sqrt{kT_e/m_i}$ in the medium ($k$ is the Boltzmann constant, $T_e$ is the temperature of the thermal electrons, and $m_i$ is the mass of the ions in the plasma) is much less than the Alfvén velocity $v_A = H_0/\sqrt{4\pi\rho}$ ($\rho$ is the density of the medium). Then, in the magnetohydrodynamic region, i.e., for $\omega \ll \omega_{Hi}$ ($\omega_{Hi} = Z_i e H / m_i c$), there are two types of oscillations: Alfvén waves with the dispersion relation
+\begin{equation*}
+\omega^\alpha(k) = \pm |k_\parallel| v_A
+\tag{9.25}
+\end{equation*}
+
+% Source book page 393
+and (fast) magnetosonic waves for which
+\begin{equation*}
+\omega^{\alpha}(\boldsymbol{k}) = \pm k v_{\text{A}}. \tag{9.26}
+\end{equation*}
+In Alfvén waves the velocity of the medium is perpendicular to the wave vector $\boldsymbol{k}$
+and to the external field $\boldsymbol{H}_{0}$, and the electric field lies in the $\boldsymbol{k}$, $\boldsymbol{H}_{0}$ plane. The group
+velocity of these waves is $\boldsymbol{v}_{\text{gr}} = v_{\text{A}} \boldsymbol{H}_{0}/H$ (we assume throughout that $v_{\text{A}} \ll c$). In
+magnetosonic waves the oscillations of the velocity of the medium lie in the plane
+of the vectors $\boldsymbol{k}$ and $\boldsymbol{H}_{0}$, and the electric field is perpendicular to this plane. The
+group velocity of the magnetosonic waves is $\boldsymbol{v}_{\text{gr}} = v_{\text{A}} \boldsymbol{k}/k$. In the interstellar medium
+with $H_{0} = 5 \cdot 10^{-6}$ Oe and with a gas density $n = 0.1 \text{ cm}^{-3}$ the Alfvén velocity is
+$v_{\text{A}} = 5 \cdot 10^{6} \text{ cm/s}$. While propagating along the magnetic field, the Alfvén and the
+magnetosonic waves are two transverse waves with opposite circular polarisation,
+propagating with the Alfvén velocity (if the velocity of sound is finite, then for
+$k_{\perp} = 0$ we have $\omega^{\text{a,m}} \approx |k_{\parallel}| v_{\text{A}} \mp 1/2 k_{\parallel}^{2} v_{T\text{i}}^{2} / \omega_{H\text{i}}$; here, $v_{T\text{i}}$ and $\omega_{H\text{i}}$ are the thermal
+velocity and the gyrofrequency of the ions of the plasma).
+
+It is easy to see that in the given case the approximation of magnetised particles,
+(9.20) and (9.22), is strictly valid only for waves that propagate along the field. This
+approximation is also chosen for its simplicity, the infinite summations in the general
+formula (9.18) vanish; moreover, this approximation is often justified, because for
+$k_{\perp} \neq 0$ magnetohydrodynamic waves (especially magnetosonic waves) are strongly
+damped. Below we shall restrict ourselves to the case of the propagation of the
+waves along the regular magnetic field $\boldsymbol{H}_{0}$.
+
+The resonance condition (9.24) has the form
+\begin{equation*}
+k_{\parallel} = \mp \frac{\omega_{H}}{v \cos \theta - \omega^{\alpha}(k)/k} = \mp \frac{Z e H_{0}}{p c (\mu - \omega^{\alpha}(k)/k v)} \tag{9.27}
+\end{equation*}
+($\theta$ is the pitch angle, i.e., the angle between $\boldsymbol{p}$ and $\boldsymbol{H}_{0}$, and we introduced the
+notation $\mu = \cos \theta$).
+
+Equation (9.18) now reduces to the following ($k = k_{\parallel}$):
+\begin{equation*}
+\begin{aligned}
+\frac{\partial \overline{f}}{\partial t} + \mu v \frac{\partial \overline{f}}{\partial z} &= \sum_{\alpha} \pi^{2} Z^{2} e^{2} \left( \frac{\omega^{\alpha}(k)}{k c} \right)^{2} \frac{1}{p^{2}} \left( \frac{\partial}{\partial p} p + \frac{\partial}{\partial \mu} \left( \frac{k_{\text{res}} v}{\omega^{\alpha}(k_{\text{res}})} - \mu \right) \right) \\
+&\times \frac{p (1 - \mu^{2}) W^{\alpha}(k_{\text{res}})}{|v \mu - \omega^{\alpha}(k_{\text{res}})/k|} \left( \frac{\partial}{\partial p} + \left( \frac{k_{\text{res}} v}{\omega^{\alpha}(k_{\text{res}})} - \mu \right) \frac{1}{p} \frac{\partial}{\partial \mu} \right) \overline{f}.
+\end{aligned} \tag{9.28}
+\end{equation*}
+Here, we have carried out a change of variables from $p_{\parallel}$ and $p_{\perp}$ to the variables
+$p = |\boldsymbol{p}|$ and $\mu$, so that $\overline{f} = \overline{f}(t, z, p, \mu)$. The quantity $W^{\alpha}(k)$ is the energy density
+of waves of type $\alpha$ with random phases and a random polarisation distribution.$^{*}$
+Taking into account the relation $v_{\text{A}}/c \ll 1$ we have for Alfvén and magnetosonic
+waves
+\begin{equation*}
+\int_{0}^{\infty} dk_{\parallel} \, W^{\alpha}(k_{\parallel}) = \int_{-\infty}^{\infty} dk_{\parallel} \, \frac{|\boldsymbol{H}_{1}^{\alpha}(k_{\parallel})|^{2}}{4 \pi}; \tag{9.29}
+\end{equation*}
+
+\footnoterule
+$^{*}$Here and in the following we shall assume that in waves propagating in a given direction along
+the field the energy density of right- and left-polarised waves is the same.
+
+% Source book page 394
+the energy of the waves is equally divided between the kinetic energy of the particles
+of the medium and the energy of the magnetic field. In Eq. (9.28) we have introduced
+the notation
+\begin{equation*}
+k_{\text{res}} = \left| \frac{ZeH_0}{pc\mu} \right| = \frac{1}{r_H|\mu|} \qquad (v_{\text{A}}/v \ll 1).
+\tag{9.30}
+\end{equation*}
+We note that the index $\alpha$ fixes not only the type of oscillations (Alfv\'en or magne-
+tosonic), but also the direction of the propagation of the wave. Since in Eq. (9.28)
+we use positive values of $k_{\parallel}$ (in fact only the value $k_{\parallel} = k_{\text{res}}$ enters), the direction
+of the propagation of a wave along the $z$ axis is determined by the sign of the
+frequency $\omega^{\alpha}(k_{\text{res}})$ (in using the expansion (9.10) for the real-valued fields $\vec{\mathcal{E}}(t, \boldsymbol{r})$
+and $\boldsymbol{H}_1(t, \boldsymbol{r})$ we have to consider that $\omega_{\alpha}(\boldsymbol{k}) = -\omega_{\alpha}^*(-\boldsymbol{k})$).
+
+From Eq. (9.28) it follows that even waves in the resonance region do not change
+the distribution function $\overline{f}$ of fast particles under the condition that for all $\alpha$
+\begin{equation*}
+\left[ \frac{\partial}{\partial p} + \left( \frac{k_{\text{res}}v}{\omega^{\alpha}(k_{\text{res}})} - \mu \right) \frac{1}{p} \frac{\partial}{\partial \mu} \right] \overline{f} = 0.
+\tag{9.31}
+\end{equation*}
+Let us choose one type of wave $\alpha$. Let, for instance, $\omega^{\alpha}(k) = kv_{\text{A}}$. Equation (9.31)
+is the usual condition for the existence of a plateau in the distribution function in
+the quasilinear theory of plasmas (see, for instance, Ref. [18]).
+
+The general form of the function $\overline{f}$ which satisfies the condition (9.31):
+\begin{equation*}
+\overline{f} = F(E(p) - pv_{\text{A}}\mu) \approx F(p) - p \frac{\partial F(p)}{\partial p} \frac{v_{\text{A}}}{v} \mu
+\tag{9.32}
+\end{equation*}
+($E(p)$ is the total energy of the particle, $F$ is an arbitrary function) corresponds
+to an arbitrary isotropic distribution function in the reference system which moves
+with the phase velocity of the wave $v_{\text{A}} \ll v$.\footnote{In this case according to the terminology used in the physics of cosmic rays the anisotropic part of the distribution function (9.32) arises due to the Compton--Getting effect (see Chapter II).} In the case of one type of wave $\alpha$
+a stationary distribution function which is uniform in space must have the form
+(9.32). In the presence of waves propagating in various directions (or with different
+dispersion relations $\omega = \omega^{\alpha}(k)$) there is no simple stationary and uniform regime
+of particle drag by the waves or, more precisely, the particle drag is always accom-
+panied by a change in their energy.
+
+Equation (9.28) shows that the particles are scattered rapidly over the angles,
+but change their energy slowly, since the derivatives $\partial/\partial\mu$ appear with the large
+factors $|k_{\text{res}}v/\omega^{\alpha}(k_{\text{res}}) - \mu| \approx v/v_{\text{A}} \gg 1$. This fact makes it possible to neglect the
+energy change of the particles and take into account only the diffusion over the
+angles in those cases in which the anisotropic part of the distribution function is
+sufficiently large, namely under the condition
+\begin{equation*}
+\overline{f} - f_0 \gg v_{\text{A}} f_0 / v,
+\tag{9.33}
+\end{equation*}
+where
+\begin{equation*}
+f_0 = \frac{1}{2} \int_{-1}^{1} d\mu \, \overline{f}.
+\tag{9.34}
+\end{equation*}
+
+% Source book page 395
+On the other hand, if we are solving the problem of the acceleration of the par\-ticles and, consequently, if we are interested in relatively large time intervals, the
+distribution function can often be assumed to be isotropic.
+
+\section{Diffusion approximation}
+
+The relaxation of the anisotropic distribution is determined by the effective scat\-tering rate of the particles, which for one type of wave $\alpha$ according to Eq. (9.28) is
+conveniently defined as
+\begin{align}
+\nu_{\mu}^{\alpha} &= 2\pi^{2}|\omega_{H}|\frac{k_{\mathrm{res}}W^{\alpha}(k_{\mathrm{res}})}{H_{0}^{2}}\left(1 - \frac{\omega^{\alpha}(k_{\mathrm{res}})}{k_{\mathrm{res}}v}\mu\right)^{2} \nonumber \\
+&\approx 2\pi^{2}|\omega_{H}|\frac{k_{\mathrm{res}}W^{\alpha}(k_{\mathrm{res}})}{H_{0}^{2}}. \tag{9.35}
+\end{align}
+The characteristic time taken to establish isotropy (or to scatter a particle over an
+angle of order unity) is equal to $(\nu_{\mu}^{\alpha})^{-1}$; it depends on the gyrofrequency of the
+scattered particle and on the relative value of the energy density of the waves in
+the resonance region (compared to the energy of the regular field).\footnote{If the basic scale $L$ of the random magnetic field is small, so that $r_{H} \gg L$ and if there
+is no turbulence in the resonance region, then the calculation should be carried out using the
+approximation (9.20)--(9.21) for nonmagnetised particles. In this case the order of magnitude of
+$\nu$ is $\nu \sim (vL/r_{H}^{2})(\Delta H/H)^{2}$, where $\Delta H$ is the amplitude of the fluctuations on the basic scale of
+the magnetic field (see Refs. [7, 11a, 47]).} We recall that
+we use the approximation of weak turbulence, so that $\nu_{\mu}^{\alpha} \ll |\omega_{H}|$.
+
+Depending on the form of the spectrum $W^{\alpha}(k)$ the frequency $\nu_{\mu}^{\alpha}$ can have a
+different dependence on the energy of the particles and, in particular, for $W^{\alpha}(k) \propto k^{-2}$
+the value of $\nu_{\mu}^{\alpha}$ does not depend on the energy in the ultrarelativistic region
+(more precisely, in this case $\nu_{\mu}^{\alpha} \propto v$).
+
+For time intervals $\Delta t \gg (\nu_{\mu}^{\alpha})^{-1}$ and for distances much larger than the relaxation
+length $v(\nu_{\mu}^{\alpha})^{-1}$, we can assume that the distribution function has the form
+\begin{equation*}
+\overline{f} = f_{0} + \delta f(\mu), \tag{9.36}
+\end{equation*}
+where the anisotropic component $\delta f(\mu)$ is small, and $f_{0}$ is defined by Eq. (9.34).
+Averaging Eq. (9.28) over the cosine of the pitch angle $\mu$ and using the equation
+obtained from (9.28) by neglecting the terms without the large quantities $f_{0}$ and
+$\nu_{\mu}^{\alpha}\delta f$, we arrive at a closed equation for the function $f_{0}$ up to terms of order
+$1/\nu_{\mu}^{\alpha}$ inclusive (see the Appendix; a similar procedure has been applied in various
+problems of the diffusion and the acceleration of particles in Refs. [9, 22--27]\footnote{For additional references see also in \S 5 after Eq. (9.109).}).
+We take into account that the parameters of the medium (the field $\boldsymbol{H}_{0}$, the plasma
+density) may vary slowly over scales that are much larger than the scattering path
+length $v(\nu_{\mu}^{\alpha})^{-1}$ of the particles:
+\begin{equation*}
+\frac{\partial f_{0}}{\partial t} - \frac{\partial}{\partial z}D_{zz}\frac{\partial f_{0}}{\partial z} + \frac{1}{3p^{2}}\frac{\partial(p^{3}u_{w})}{\partial p}\frac{\partial f_{0}}{\partial z} - \frac{\partial u_{w}}{\partial z}\frac{p}{3}\frac{\partial f_{0}}{\partial p} = \frac{1}{p^{2}}\frac{\partial}{\partial p}p^{2}D_{pp}\frac{\partial}{\partial p}f_{0}. \tag{9.37}
+\end{equation*}
+
+% Source book page 396
+Here, the effective velocity of convective particle transport by the waves is equal to
+
+\begin{equation*}
+u_w = v_A \int_0^1 d\mu \frac{3(1 - \mu^2)}{2} \frac{\nu_\mu^+ - \nu_\mu^-}{\nu_\mu^+ + \nu_\mu^-}; \tag{9.38}
+\end{equation*}
+
+the spatial coefficient of diffusion along the regular field $\mathrm{H}_0$ is given by the relation
+
+\begin{equation*}
+D_{zz} = \frac{v^2}{2} \int_0^1 d\mu \frac{1 - \mu^2}{\nu_\mu^+ + \nu_\mu^-}, \tag{9.39}
+\end{equation*}
+
+and the momentum diffusion coefficient, which determines the stochastic acceleration of the particles, is equal to
+
+\begin{equation*}
+D_{pp} = p^2 (v_A/v)^2 \int_0^1 d\mu \, 2(1 - \mu^2) \nu_\mu^+ \nu_\mu^- / (\nu_\mu^+ + \nu_\mu^-). \tag{9.40}
+\end{equation*}
+
+The scattering frequencies $\nu_\mu^+$ and $\nu_\mu^-$ are determined by Eq. (9.35), and the indices $+$ and $-$ correspond to waves that propagate along the field $\boldsymbol{H}_0$ and opposite to the field, respectively.
+Let us also give the expression for the particle flux:
+
+\begin{equation*}
+J_z = \frac{v}{2} \int_{-1}^1 d\mu \, \mu \, \delta f = -D_{zz} \frac{\partial f_0}{\partial z} - \frac{u_w}{3} p \frac{\partial f_0}{\partial p}. \tag{9.41}
+\end{equation*}
+
+The anisotropic part of the distribution function is equal to
+
+\begin{equation*}
+\delta f = -v \int_0^\mu \frac{d\mu_1}{\nu_{\mu_1}^- + \nu_{\mu_1}^+} \frac{\partial f_0}{\partial z} - \frac{v_A}{v} \int_0^\mu d\mu_1 \frac{\nu_{\mu_1}^+ - \nu_{\mu_1}^-}{\nu_{\mu_1}^+ + \nu_{\mu_1}^-} p \frac{\partial f_0}{\partial p}. \tag{9.42}
+\end{equation*}
+
+Let us mention two important special cases in which the general equation (9.37) simplifies. Let the energy density of the waves that propagate along the field and in the opposite direction be equal, i.e., $\nu_\mu^+ = \nu_\mu^-$. Then we have
+
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \frac{\partial}{\partial z} D_{zz} \frac{\partial}{\partial z} f_0 = \frac{1}{p^2} \frac{\partial}{\partial p} p^2 D_{pp} \frac{\partial f_0}{\partial p}. \tag{9.43}
+\end{equation*}
+
+If we assume that all waves propagate in one (positive or negative) direction, then we have $\nu_\mu^- = 0$ or $\nu_\mu^+ = 0$. In this case we obtain
+
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \frac{\partial}{\partial z} D_{zz} \frac{\partial f_0}{\partial z} \pm v_A \frac{\partial f_0}{\partial z} \mp \frac{\partial v_A}{\partial z} \frac{p}{3} \frac{\partial f_0}{\partial p} = 0. \tag{9.44}
+\end{equation*}
+
+In general, particle-wave scattering leads to diffusion of the particles in space, to convective transport associated with a regular (i.e., adiabatic) change of the energy in a nonuniform flux, and to stochastic acceleration. Under the condition $\nu_\mu^+ = \nu_\mu^-$ there is no convective transport and for $\nu_\mu^- = 0$ or $\nu_\mu^+ = 0$ there is no stochastic
+
+% Source book page 397
+acceleration. In general the particle flux $J_z$ is a combination of the diffusion flux
+and the Compton--Getting flux.
+
+Our derivation of the diffusion equation (9.37) was based on the representation of
+the distribution function in the form (9.36). In analogy with some other problems
+of kinetic theory, to obtain the diffusion approximation it is more natural (and
+simpler) to use an expansion of the distribution function into a series in Legendre
+polynomials $\mathcal{P}_l(\mu)$. More precisely, taking into account the first two terms of the
+expansion $\overline{f} = \sum_{l=0}^{\infty} A_l \mathcal{P}_l(\mu)$, i.e., the representation
+\begin{equation*}
+\overline{f} = f_0 + (3\mu/v)J_z
+\tag{9.45}
+\end{equation*}
+($J_z$ does not depend on $\mu$) leads to a diffusion equation for $f_0$. In this case we
+obtain an expression for the diffusion coefficient $D_{zz}$ which is different from (9.39),
+but in general of the same order of magnitude. Thus, using (9.45) we obtain for
+$\nu_{\mu}^+ = \nu_{\mu}^- = \nu_{\mu}/2$ from the general equation (9.28)
+\begin{equation*}
+D_{zz} = v^2 \left( \frac{9}{2} \int_0^1 \mathrm{d}\mu \, (1 - \mu^2) \nu_{\mu} \right)^{-1}
+\tag{9.46}
+\end{equation*}
+A detailed analysis in Ref. [28] of these two approaches using the eigenfunctions
+of the angular scattering operator of the particles showed that in the given case
+the series of Legendre polynomials converges in general slowly and that Eq. (9.39)
+is more precise. The convergence depends on the form of the spectrum $W(k)$ and
+improves for almost isotropic angular scattering of the particles, more precisely, in
+the case when $\nu_{\mu}$ does not depend on $\mu$.
+
+Let us assume that the spectrum of waves has a power-law behaviour:
+\begin{equation*}
+W(k) = \frac{s-1}{k_0} \left( \frac{k}{k_0} \right)^{-s} \frac{H_{r\perp}^2}{4\pi} \quad (s > 1, \ W(k) = 2W^+(k) = 2W^-(k)),
+\tag{9.47}
+\end{equation*}
+where $H_{r\perp}$ is the component of the random field perpendicular to the regular field
+on the basic scale $\lambda_0 = 2\pi/k_0$; then, according to Eqs. (9.35) and (9.39) we obtain
+(for $\nu_{\mu}^+ = \nu_{\mu}^-$)
+\begin{equation*}
+D_{zz} = \frac{v\lambda_0}{(s-1)2\pi^2} \frac{H_0^2}{H_{r\perp}^2} \left( \frac{2\pi r_H}{\lambda_0} \right)^{2-s} \left( \frac{1 - \mu_*^{2-s}}{2-s} - \frac{1 - \mu_*^{4-s}}{4-s} \right).
+\tag{9.48}
+\end{equation*}
+Here, the integration over $\mu$ is not from zero, as in Eq. (9.39), but from some
+value $\mu_* < 1$. For $\mu_* \to 0$ the expression for $D_{zz}$ diverges for a sufficiently steep
+spectrum, $s \ge 2$. In this case, the particles are scattered over the angles, but they
+do not pass through the region $\mu \approx 0$ (i.e., $\theta \approx \pi/2$) from one hemisphere to the
+other.$^*$ The formal elimination of the divergence for $\mu_* \to 0$ is related to issues
+
+\footnoterule
+$^*$In the resonance condition (9.30), which we have used, we have omitted the term of order
+$v_{\mathrm{A}}/v \ll 1$ (see the exact formula (9.27)). If we take this term into account, then for $\nu_{\mu}^+ \nu_{\mu}^- \ne 0$
+the expression for the spatial diffusion coefficient converges (for more details see Ref. [29]).
+
+% Source book page 398
+outside the framework of the quasilinear approximation [8, 10, 11a, 29a--32] and
+in the language of plasma physics it is due to resonance broadening in the wave--
+particle interaction [16]. In fact, in the propagation of cosmic rays in the interstellar
+medium this difficulty is apparently removed by the interaction of the particles with
+long magnetosonic waves which propagate at an angle with the regular field $H_0$.
+As an order of magnitude we have $\mu_* \sim (\Delta H/H)^{1/2}$, where $\Delta H$ is the amplitude
+of magnetosonic waves with wavelengths much larger than the gyroradius of the
+particle [31a]. Another possibility is the interaction with short waves by means of
+a Cherenkov resonance.
+
+Let us estimate the possible diffusion coefficient of cosmic rays in the Galaxy
+on the assumption that in the interstellar medium there is a power-law spectrum
+of inhomogeneities of the magnetic field over scales from 100 pc down to less than
+$10^{-6}$ pc. We take the value $H_0 = 5 \cdot 10^{-6}$ Oe. If in accordance with the data of
+Chapter III on the chemical composition of cosmic rays, we assume that in the
+ultrarelativistic energy region $D \propto E^{0.3}$, then from Eq. (9.48) the value $s = 1.7$
+follows. In this case the diffusion coefficient of the particles along the field is equal
+to
+\begin{equation*}
+D_{zz} \approx 3 \cdot 10^{28} \frac{H_0^2}{H_{r\perp}^2} \frac{v}{c} \left( \frac{pc}{7Z\,\text{GeV}} \right)^{0.3} \,\text{cm}^2/\text{s}. \tag{9.49}
+\end{equation*}
+Taking into account that on the basic scale the regular and the random fields are of
+the same order of magnitude, we arrive at the estimate $D_{zz} \approx 10^{28}$--$10^{29}$ cm$^2$/s for
+a particle energy of the order of several GeV. The value obtained for the diffusion
+coefficient agrees well with the value determined from the various data on cosmic
+rays (see Chapters III and V), and this indicates that in principle it is possible
+to explain the diffusive nature of the motion of cosmic rays by the scattering of
+particles and waves and by the inhomogeneities of the magnetic field. However, there
+remains the unanswered question whether there exists in the interstellar medium a
+power-law spectrum of waves starting at scales $\lambda_0 \sim 100$ pc and down to scales of
+the order of $10^{12}$ cm. The latter are necessary for the scattering of particles with
+energies down to tens of MeV. We shall come back to this problem in \S 7 of this
+chapter.
+
+Let us now discuss the expression for the anisotropy of cosmic rays in the diffusion
+approximation. We define the anisotropy (along the field) as
+\begin{equation*}
+\delta_\parallel = (\overline{f}_{\text{max}} - \overline{f}_{\text{min}}) / (\overline{f}_{\text{max}} + \overline{f}_{\text{min}}). \tag{9.50}
+\end{equation*}
+Here, $\overline{f}_{\text{max}}$ and $\overline{f}_{\text{min}}$ are the maximum and the minimum values of $\overline{f}$ with respect
+to the pitch angle. Using Eqs. (9.36), (9.39), and (9.42) for $\nu_\mu^+ = \nu_\mu^- = \nu_\mu/2$ we
+obtain
+\begin{equation*}
+\delta_\parallel = \left( \int_0^1 \frac{d\mu}{\nu_\mu} \right) \left( \frac{3}{2} \int_0^1 d\mu \frac{1 - \mu^2}{\nu_\mu} \right)^{-1} \frac{3D_{zz}}{v} \frac{1}{f_0} \frac{\partial f_0}{\partial z}. \tag{9.51}
+\end{equation*}
+If the spectrum of waves has the form (9.47), then from Eq. (9.51) it follows that
+\begin{equation*}
+\delta_\parallel = \frac{4 - s}{3} \frac{3D_{zz}}{v} \frac{1}{f_0} \frac{\partial f_0}{\partial z}. \tag{9.52}
+\end{equation*}
+
+% Source book page 399
+For an alternative definition of the anisotropy in the anisotropic part of the distribution function we include only the amplitude of the first harmonic in the pitch angle. Let us expand the function $\overline{f}$ in Legendre polynomials:
+\begin{equation*}
+\overline{f} = \sum_l A_l \mathcal{P}_l(\mu) = f_0 + A_1 \mu + \dots, \tag{9.53}
+\end{equation*}
+
+and let us define the anisotropy as
+\begin{equation*}
+\delta_\parallel^1 = A_1 / f_0. \tag{9.54}
+\end{equation*}
+
+Using Eqs. (9.36), (9.39), and (9.42) we obtain
+\begin{equation*}
+\delta_\parallel^1 = \frac{3 D_{zz}}{v} \frac{1}{f_0} \frac{\partial f_0}{\partial z}. \tag{9.55}
+\end{equation*}
+
+Equations (9.52) and (9.55), corresponding to the two different definitions of the anisotropy, are only the same in the case of isotropic scattering, i.e., if $\nu_\mu$ does not depend on $\mu$, which can be achieved for $W(k) \propto 1/k$ and leads to a dependence $\delta f \propto \mu$.
+
+We note that the anisotropic part $\delta f$ (Eq. (9.42)) of the distribution function in first order in $1/\nu_\mu$ is an odd function of the cosine of the pitch angle $\mu$ and, in general, contains all odd spherical harmonics in the expansion (9.53). The exception is the case of the spectrum $W(k) \propto 1/k$. In this case nonvanishing odd spherical harmonics $A_{2n+1} \mathcal{P}_{2n+1}(\mu)$ ($n = 0, 1, 2, \dots$) arise only in calculating $\delta f$ with an accuracy of $(1/\nu_\mu)^{2n+1}$. Accordingly, all even harmonics in the expansion (9.53) already arise in calculating with an accuracy of $(1/\nu_\mu)^2$. Again the exception is $W(k) \propto 1/k$, in which case a nonvanishing coefficient $A_{2(n+1)}$ appears in calculating $\delta f$ with an accuracy of $(1/\nu_\mu)^{2(n+1)}$. The special position of the spectrum $W(k) \propto 1/k$ is due to the fact that only in this case do the eigenfunctions of the pitch-angle scattering operator coincide with the Legendre polynomials $\mathcal{P}_l(\mu)$ (isotropic scattering).
+
+The derivation of the diffusion equation (9.37) showed that, generally speaking, diffusion in space is accompanied by stochastic acceleration of the particles (this is only not so in the special case $\nu_\mu^+ = 0$ or $\nu_\mu^- = 0$; see also the discussion in Ref. [33]). Together with this the energy dependence of the fraction of secondary nuclei in cosmic rays indicates that in the interstellar medium there cannot be appreciable acceleration of particles with energies higher than a few GeV (see Chapter III). Thus, during the escape time of the particles from the system, which we estimate as $T \sim h_h^2 / D$, where $D \approx 1/3 D_{zz}$ (this relation is discussed in the next section), the acceleration is insignificant, i.e., the characteristic time $T_{\mathrm{a}}$ that it takes for the particles to change their energy should be comparatively large:
+\begin{equation*}
+T / T_{\mathrm{a}} \sim h_h^2 D_{pp} / (D p^2) \ll 1. \tag{9.56}
+\end{equation*}
+
+With Eqs. (9.39) and (9.40) and for the spectrum of waves (9.47) the last inequality takes the form
+\begin{equation*}
+\frac{T}{T_{\mathrm{a}}} \sim \frac{h_h^2 v_{\mathrm{A}}^2}{D_{zz}^2} \frac{3}{s(s+2)(2-s)(4-s)} \ll 1. \tag{9.57}
+\end{equation*}
+
+% Source book page 400
+Using the expression obtained in Chapter III for the average path length of the
+particles,
+\[
+x_\ell \approx h_{\text{g}} h_{\text{h}} n_{\text{g}} v / D,
+\]
+and putting $s = 1.7$, we find [34]:
+\begin{equation*}
+T/T_{\text{a}} \sim (v_{\text{A}} x_\ell / 3 v n_{\text{g}} h_{\text{g}})^2. \tag{9.58}
+\end{equation*}
+From this for $v_{\text{A}}/v \approx 10^{-4}$, $x_\ell \approx 3 \cdot 10^{24}\,\text{cm}^{-2}$, and $n_{\text{g}} h_{\text{g}} \approx 3 \cdot 10^{20}\,\text{cm}^{-2}$ we
+obtain $T/T_{\text{a}} \sim 0.1$, so that, apparently, the inequality $T/T_{\text{a}} < 1$ is satisfied but
+with a small margin (see also \S 12 of Chapter III). We note that the correctness
+of this conclusion depends on the average density $n_{\text{g}}$ of the interstellar gas in the
+disc. Above we assumed that $n_{\text{g}} = 1\,\text{cm}^{-3}$. If the cosmic rays do not penetrate
+into massive dense clouds of gas (for instance, in view of the conservation of an
+adiabatic invariant, i.e., the effect of the reflection of the particles from regions
+with an enhanced magnetic field strength in the clouds), then the effective density
+$n_{\text{g}}$ would decrease approximately to $n_{\text{g}} \lesssim 0.1\,\text{cm}^{-3}$ and the inequality $T/T_{\text{a}} < 1$
+would possibly not be satisfied. Thus, the absence of appreciable acceleration in the
+interstellar medium is an indirect argument in favour of a homogeneous distribution
+of the cosmic rays in the interstellar gas.
+
+The value of the path length $x_\ell$ which we used refers to particles with energies
+$\epsilon_{\text{k}} \sim 2\text{--}3\,\text{GeV}/\text{nucleon}$. At higher energies the value of $x_\ell$ decreases and the role
+of interstellar acceleration also decreases. For energies $\epsilon_{\text{k}} \sim 1\,\text{GeV}/\text{nucleon}$ the
+value of $x_\ell$ possibly increases and for these low-energy particles acceleration in the
+interstellar medium may be important.
+
+We note that in models of the propagation of cosmic rays in which the diffusion
+coefficient $D$ resulting from resonant scattering on magnetohydrodynamic waves
+is less than required for providing the observed abundance of secondary nuclei,
+a significant acceleration of the particles in the interstellar medium may become
+a serious difficulty. In particular, this remark applies to models with convective
+transport of cosmic rays from the Galaxy by means of the galactic wind (see Chapter
+III) and to models with turbulent diffusion (see \S 5 below).
+
+In conclusion of this section let us briefly discuss the question of the diffusion of
+particles transversely to the magnetic field. As we mentioned already, this diffusion
+should be weak, since the cosmic rays are highly magnetised. To determine the
+motion of the particles transverse to the uniform magnetic field $\boldsymbol{H}_0$ we have to use
+the full (not averaged over the angle $\varphi$, as was done in (9.16)) distribution function
+$\langle f(t, \boldsymbol{r}, p_\parallel, p_\perp, \varphi) \rangle$. Taking into account the dependence on $\varphi$ and going over to the
+diffusion approximation, i.e., to the approximation in which the anisotropic part
+of the function $\langle f \rangle$ is small, leads to two types of particle fluxes transverse to the
+field.
+
+First, the Hall flux
+\begin{equation*}
+\boldsymbol{J}_H = \frac{v^2}{3\omega_H} \left( \frac{\boldsymbol{H}_0}{|\boldsymbol{H}_0|} \times \nabla f_0 \right), \tag{9.59}
+\end{equation*}
+which can be included in the diffusion tensor of cosmic rays and determines its
+
+% Source book page 401
+antisymmetric part [13, 35, 36]:
+\begin{equation*}
+D_{xy} = -v^2/3\omega_H, \quad D_{yx} = v^2/3\omega_H; \tag{9.60}
+\end{equation*}
+secondly, the diffusion flux. For the case that we have considered in detail, the
+propagation of transverse magnetohydrodynamic waves along the uniform magnetic
+field, the particles do not scatter in the angle $\varphi$ and the diffusion flux is equal to
+zero, so that $D_{xx} = D_{yy} = 0$. If there are waves in the medium that propagate at
+an angle with the field $\boldsymbol{H}_0$, then we obtain nonvanishing diffusion coefficients [7]
+\begin{equation*}
+D_{xx} = D_{yy} \approx \frac{\pi v}{H_0^2} \int_0^1 \mathrm{d}\mu \, \frac{1 - \mu^2}{|\mu|} W_{\parallel}(k_{\mathrm{res}}). \tag{9.61}
+\end{equation*}
+Here, $W_{\parallel}(k_{\mathrm{res}})$ is the energy density of the waves with only the longitudinal (along
+$\boldsymbol{H}_0$) components of the fluctuating magnetic field taken into account, see also Ref.
+[37a].
+
+We emphasize once more that for the propagation of cosmic rays in the inter-
+stellar medium the diffusion of particles with energies $E \ll 10^6\,\mathrm{GeV}$ transverse to
+the magnetic field is small and, apparently, does not have to be taken into account.
+But this holds only for the Hall flux and for resonant scattering. In the next section
+we shall discuss the role of a large-scale random magnetic field in dragging particles
+transverse to the average field. This mechanism turns out to be very effective.
+
+\section{Diffusion of cosmic rays in a large-scale random magnetic field}
+
+We shall discuss the effect on the motion of cosmic rays of inhomogeneities of
+the magnetic field on scales much larger than the gyroradius of the particles.
+
+In principle, the free motion of the particles along the lines of force of a random
+magnetic field could lead to diffusion of the particles with a diffusion coefficient
+$D \sim Lv$, where $L$ is the correlation length of the random field. However, for a value
+$L \sim 100\,\mathrm{pc}$ which is typical in the interstellar medium the diffusion coefficient $D \gtrsim$
+$10^{30}\,\mathrm{cm}^2/\mathrm{s}$ estimated in this way is too large (see Chapter III). Therefore, adiabatic
+motion of the cosmic rays in the random large-scale magnetic field of the Galaxy
+apparently does not give the required diffusion coefficient. Additional scattering is
+needed, for instance, the resonant scattering considered in the preceding sections.
+
+All the same, the role of the large-scale random magnetic field in the propagation
+of cosmic rays may still be large. The scattering on small-scale weak turbulence
+leads mainly to diffusion along the field. The large-scale random field gives rise to
+random rotations of the local extremely anisotropic diffusion tensor and can thereby
+make the diffusion in the medium isotropic. Here, we assume that $L \gg l$, where
+$l$ is the path length of particle transport along the field resulting from small-scale
+scattering.
+
+For investigating this effect let us consider the problem of the diffusion of particles
+in the medium with a weakly fluctuating diffusion tensor. The diffusion equation
+for the isotropic part of the particle distribution function has the form
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \nabla_i D_{ij} \nabla_j f_0 = 0. \tag{9.62}
+\end{equation*}
+
+% Source book page 402
+Without specifying the form of the diffusion tensor $D_{ij}$, let us present it in the form
+\begin{equation*}
+D_{ij} = \langle D_{ij} \rangle + \delta D_{ij}.
+\tag{9.63}
+\end{equation*}
+Correspondingly we have
+\begin{equation*}
+f_0 = \langle f \rangle + \delta f.
+\tag{9.64}
+\end{equation*}
+Here the notation $\langle \cdots \rangle$ denotes averaging over large-scale fluctuations with characteristic scale $L$.
+
+Let us average Eq. (9.62):
+\begin{equation*}
+\frac{\partial \langle f \rangle}{\partial t} - \nabla_i \langle D_{ij} \rangle \nabla_j \langle f \rangle - \nabla_i \langle \delta D_{ij} \nabla_j \delta f \rangle = 0.
+\tag{9.65}
+\end{equation*}
+In order to find an equation for the function $\langle f \rangle$ we have to calculate the correlation function $\langle \delta D_{ij} \nabla_j \delta f \rangle$ in (9.65). Subtracting (9.65) from (9.62) we obtain
+\begin{equation*}
+\frac{\partial \delta f}{\partial t} - \nabla \langle D_{ij} \rangle \nabla_j \delta f - \nabla_i \delta D_{ij} \nabla_j \langle f \rangle = \nabla_i \delta D_{ij} \nabla_j \delta f - \nabla_i \langle \delta D_{ij} \nabla_j \delta f \rangle.
+\tag{9.66}
+\end{equation*}
+Assuming that the fluctuations are small, we omit the quadratic terms on the right-hand side of the last equation, determine the function $\delta f$, and substitute it into Eq. (9.65). We obtain the following closed equation for the average distribution function [38]
+\begin{equation*}
+\begin{aligned}
+\frac{\partial \langle f \rangle}{\partial t} &- \nabla_i \langle D_{ij} \rangle \nabla_j \langle f \rangle + \nabla_i \int \mathrm{d}^3 k \int_0^\infty \mathrm{d}\tau \, U_{ijmn}(\tau, \boldsymbol{k}) \\
+&\times [k_j + \mathrm{i} \nabla_j] \mathrm{e}^{-\tau k_\alpha k_\beta \langle D_{\alpha\beta} \rangle} [k_m + \mathrm{i} \nabla_m] \nabla_n \langle f(t - \tau, \boldsymbol{r}) \rangle = 0.
+\end{aligned}
+\tag{9.67}
+\end{equation*}
+Here we have introduced the correlation function of the Fourier components of the tensor $\delta D_{ij}(t, \boldsymbol{r}) = \int \mathrm{d}^3 k \, \delta \tilde{D}_{ij}(t, \boldsymbol{k}) \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}$:
+\begin{equation*}
+\langle \delta \tilde{D}_{ij}(t_1, \boldsymbol{k}_1) \delta \tilde{D}_{mn}(t_2, \boldsymbol{k}_2) \rangle = \delta^3(\boldsymbol{k}_1 + \boldsymbol{k}_2) U_{ijmn}(t_1 - t_2, \boldsymbol{k}_1).
+\tag{9.68}
+\end{equation*}
+The fluctuations are assumed to be statistically uniform. (The general form of the tensor $U_{ijmn}$ can be found in Ref. [39].)
+
+In the general case the function $\langle f \rangle$ obeys an integrodifferential equation of the fourth order in $\nabla_i$. However, the terms with higher derivatives, underlined in (9.67), are small (since $k \sim L^{-1} \gg \nabla \langle f \rangle / \langle f \rangle$) and can usually be omitted.
+
+Let $\tau_c$ be the characteristic correlation time for the function $U_{ijmn}(\tau, \boldsymbol{k})$. Let us consider the limiting case of rapid fluctuations
+\begin{equation*}
+\tau_c \ll \tau_\mathrm{d} = L^2 / D.
+\tag{9.69}
+\end{equation*}
+Here we have introduced the time $\tau_\mathrm{d}$ taken for diffusion of the particles through a correlated field region. The fluctuations $\delta D_{ij}$ can in this case be considered delta-function correlations, i.e., we can assume that $U_{ijmn}(\tau, \boldsymbol{k}) = 2\tau_c \delta(\tau) V_{ijmn}(\boldsymbol{k})$.
+
+% Source book page 403
+Equation (9.67) then reduces to the usual diffusion equation for the function
+$\langle f(t, \boldsymbol{r})\rangle$ with the diffusion tensor
+\begin{equation*}
+D_{in}^{\mathrm{eff}} = \langle D_{in}\rangle - \tau_{\mathrm{c}} \int \mathrm{d}^3 k\, k_j k_m V_{ijmn}(\boldsymbol{k}).
+\tag{9.70}
+\end{equation*}
+The second term in the last equation gives a small correction to $\langle D_{in}\rangle$ of order
+$\tau_{\mathrm{c}} (\delta D)^2 L^{-2}$. Thanks to the fact that $\delta D/D$ and $\tau_{\mathrm{c}}/\tau_{\mathrm{d}}$ are small, we can with high
+accuracy take $\langle D_{in}\rangle$ as the effective diffusion tensor $D_{in}^{\mathrm{eff}}$ and we can use the following
+equation as the transport equation of cosmic rays
+\begin{equation*}
+\frac{\partial \langle f\rangle}{\partial t} - \nabla_i \langle D_{ij}\rangle \nabla_j \langle f\rangle = 0.
+\tag{9.71}
+\end{equation*}
+
+Formally the problem of averaging the local diffusion tensor $D_{ij}$ and of calculat-
+ing the quantity $\langle D_{ij}\rangle$ is solved by introducing the matrix $M_{ik}$ for transforming the
+components of the tensor from the local system of Cartesian coordinates associated
+with the local field $\boldsymbol{H}$ to the global system of Cartesian coordinates in which Eq.
+(9.71) is described. The matrix $M_{ik}$ depends on the corresponding Euler angles $\alpha$,
+$\beta$, and $\gamma$, which are averaged over (denoted by a bar):
+\begin{equation*}
+\langle D_{ij}\rangle = \overline{M_{ik} D_{kl} M_{lj}^{\mathrm{T}}}.
+\tag{9.72}
+\end{equation*}
+
+If the random field is statistically isotropic and superimposed on the uniform
+regular field $\boldsymbol{H}_0$, than we obtain for the tensor $D_{ij} = D_{\parallel} H_i H_j / H^2$
+\begin{equation*}
+\begin{array}{l}
+\displaystyle \langle D_{ij}\rangle = \frac{D_{\parallel}}{1 + \langle A^2\rangle} (h_i h_j + \textstyle{\frac{1}{3}} \langle A^2\rangle \delta_{ij}), \\[12pt]
+\langle D\rangle_{\perp} / \langle D\rangle_{\parallel} = \langle A^2\rangle (3 + \langle A^2\rangle)^{-1}.
+\end{array}
+\tag{9.73}
+\end{equation*}
+Here, $\boldsymbol{h} = \boldsymbol{H}_0 / H_0$ and $\boldsymbol{A} H_0$ is the amplitude of the random field.
+
+If the random field lies in a plane perpendicular to the regular uniform field $\boldsymbol{H}_0$
+and is isotropic in this plane, then we have
+\begin{equation*}
+\begin{array}{l}
+\displaystyle \langle D_{ij}\rangle = \frac{D_{\parallel}}{1 + \langle A^2\rangle} \left[ (1 - \textstyle{\frac{1}{2}} \langle A^2\rangle) h_i h_j + \textstyle{\frac{1}{2}} \langle A^2\rangle \delta_{ij} \right], \\[12pt]
+\langle D\rangle_{\perp} / \langle D\rangle_{\parallel} = \frac{1}{2} \langle A^2\rangle.
+\end{array}
+\tag{9.74}
+\end{equation*}
+
+These formulae show that for sufficiently rapid fluctuations of the random large-
+scale field, when the correlation time is much shorter than the diffusion time of the
+particles through a correlated field region, $\tau_{\mathrm{c}} \ll \tau_{\mathrm{d}}$, and for $A^2 \sim 1$ the diffusion of
+strongly magnetized particles is on average almost isotropic, $\langle D\rangle_{\perp} / \langle D\rangle_{\parallel} \approx 0.2\text{--}0.5$.
+The averaging should be over scales which are larger than the fundamental scale
+$L$ of the random field. In the interstellar medium a regime of rapid fluctuations is
+achieved for $\tau_{\mathrm{c}} < L^2 / D_{\parallel} \approx 3 \cdot 10^{12}\,\mathrm{s}$ (we put $L \approx 100\,\mathrm{pc}$ and $D_{\parallel} \approx 3 \cdot 10^{28}\,\mathrm{cm}^2/\mathrm{s}$).
+
+% Source book page 404
+The possibility of its realisation seems unlikely, since the required characteristic
+velocity of turbulent motions of the medium, $u_t \sim L/\tau_c \approx 10^3\,\text{km/s}$ is too high.
+(Note that in this case cosmic-ray transport is determined by the turbulent diffusion
+(9.110).)
+
+Let us now consider the case of a slowly fluctuating large-scale field, i.e., the
+case $\tau_c \gg \tau_\text{d}$. If we assume that the fluctuations are strictly stochastic (i.e., if we
+put $\tau_c = \infty$ and $U_{ijmn}(\tau, \boldsymbol{k}) = V_{ijmn}(\boldsymbol{k})$), then at time intervals $\Delta t \gg \tau_\text{d}$ and
+neglecting the underlined terms Eq. (9.67) transforms into the diffusion equation
+\begin{equation*}
+\frac{\partial \langle f \rangle}{\partial t} - \nabla_i D_{in}^\text{eff} \nabla_n \langle f \rangle = 0
+\tag{9.75}
+\end{equation*}
+with the effective diffusion tensor
+\begin{equation*}
+D_{in}^\text{eff} = \langle D_{in} \rangle - \int \text{d}^3 k \, \frac{k_j k_m V_{ijmn}(\boldsymbol{k})}{k_\alpha k_\beta \langle D_{\alpha\beta} \rangle} \qquad (\tau_c = \infty).
+\tag{9.76}
+\end{equation*}
+The last term in Eq. (9.76) is small in almost all cases, if the fluctuations are small,
+$\delta D/D \ll 1$. However, there is one exception which is very important for strongly
+magnetised particles. This we shall discuss below.
+
+Let us assume that the local diffusion tensor has the form
+\begin{equation*}
+D_{ij} = D_\parallel \frac{H_i H_j}{H^2} + D_\perp \left( \delta_{ij} - \frac{H_i H_j}{H^2} \right) + D_\text{A} e_{ijs} \frac{H_s}{H}.
+\tag{9.77}
+\end{equation*}
+Here we have introduced the Hall (antisymmetric) component $D_\text{A}$ of the diffusion
+tensor and the diffusion coefficients along ($D_\parallel$) and transverse ($D_\perp$) to the local
+magnetic field. For $D_\perp = D_\text{A} = 0$, which corresponds to diffusion strictly along the
+direction of the local magnetic field, we obtain from Eq. (9.76)
+\begin{equation*}
+D_{in}^\text{eff} = (1 - \langle A^2 \rangle) D_\parallel h_i h_n.
+\tag{9.78}
+\end{equation*}
+Consequently, at least up to $A^2$ terms (the formulae used here have exactly this
+precision) there is in the system on average no diffusion transverse to the direction
+of the uniform field $\boldsymbol{H}_0$ (in spite of the randomness of the field lines transverse to
+the average field $\boldsymbol{H}_0$).
+
+If $D_\perp$, $D_\text{A} \neq 0$, we get the corresponding extra terms in the expression for
+$D_{in}^\text{eff}$. Thus, for a statistically isotropic random field $\boldsymbol{A} H_0$ the effective coefficient of
+diffusion transverse to the direction of the average field $\boldsymbol{H}_0$ is
+\begin{align}
+D_\perp^\text{eff} &= \frac{\delta_{ij} - h_i h_j}{2} D_{ij}^\text{eff} = D_\perp + \frac{\langle A^2 \rangle}{4} \left( D_\perp + \frac{D_\text{A}^2}{D_\parallel - D_\perp} \right) \nonumber \\
+&\times \left( 1 + \frac{D_\parallel - 2D_\perp}{\sqrt{D_\perp (D_\parallel - D_\perp)}} \arctan \sqrt{\frac{D_\parallel - D_\perp}{D_\perp}} \, \right) \qquad (D_\parallel > D_\perp).
+\tag{9.79}
+\end{align}
+
+% Source book page 405
+For $D_{\perp} \ll D_{\parallel}$ and $D_{\mathrm{A}} \ll D_{\parallel}$, which corresponds to the case of strongly magnetised
+particles, this relation leads to the expression$^*$
+\begin{equation*}
+D_{\perp}^{\mathrm{eff}} \approx D_{\perp} + \frac{\pi}{8} \langle A^2 \rangle \left( \sqrt{D_{\perp} D_{\parallel}} + \frac{D_{\mathrm{A}}^2}{\sqrt{D_{\perp} D_{\parallel}}} \right).
+\tag{9.80}
+\end{equation*}
+
+If the random large-scale field is not static ($\tau_c \neq \infty$), but fluctuates slowly, so
+that
+\begin{equation*}
+\tau_c \gg \tau_{\mathrm{d}} = L^2 / D,
+\tag{9.81}
+\end{equation*}
+then the general equation (9.67) reduces to a diffusion equation, and for $D_{\perp} =$
+$D_{\mathrm{A}} = 0$ we obtain
+\begin{equation*}
+D_{\perp}^{\mathrm{eff}} = \tfrac{1}{2} D_{\parallel} \int \int \mathrm{d}\omega \, \mathrm{d}^3 k I_{sp}(\omega, \boldsymbol{k}) (\delta_{sp} - h_s h_p) \left[ 1 + \frac{D_{\parallel}^2 k_{\parallel}^4}{\omega^2} \right]^{-1}.
+\tag{9.82}
+\end{equation*}
+
+Here we have introduced the spectral power $I_{sp}(\omega, \boldsymbol{k})$ of fluctuations of the field
+defined by the relation
+\begin{equation*}
+\langle \widetilde{A}_s(\omega_1, \boldsymbol{k}_1) \widetilde{A}_p(\omega_2, \boldsymbol{k}_2) \rangle = \delta(\omega_1 + \omega_2) \delta^3(\boldsymbol{k}_1 + \boldsymbol{k}_2) I_{sp}(\omega_1, \boldsymbol{k}_1),
+\tag{9.83}
+\end{equation*}
+where
+\[
+A_s(t, \boldsymbol{r}) = \int \int \mathrm{d}\omega \, \mathrm{d}^3 k \, \widetilde{A}_s(\omega, \boldsymbol{k}) \mathrm{e}^{-\mathrm{i}\omega t + \mathrm{i}\boldsymbol{k} \cdot \boldsymbol{r}},
+\]
+\[
+\int \int \mathrm{d}\omega \, \mathrm{d}^3 k \, I_{ss}(\omega, \boldsymbol{k}) = \langle A^2 \rangle, \quad k_s I_{sp} = 0.
+\]
+
+Assuming that the large-scale turbulence in the interstellar medium is a set of
+random Alfv\'en waves with the dispersion relation $\omega^2 = k_{\parallel} v_{\mathrm{a}}^2$ and isotropically
+distributed in $\boldsymbol{k}$ space, we obtain from the general formula (9.82)
+\begin{equation*}
+D_{\perp}^{\mathrm{eff}} = \frac{\sqrt{\pi}}{2\sqrt{2}} \langle A^2 \rangle L v_{\mathrm{A}},
+\tag{9.84}
+\end{equation*}
+the numerical coefficient in the last equation is obtained for a Gaussian wave spec-
+trum with a fundamental scale $L$. (In this case the turbulent diffusion (9.110) gives
+transverse diffusion of the same order as (9.84).)
+
+The diffusion of magnetised particles transverse to the average magnetic field in
+the case of the stochastic or slow fluctuations (9.79)--(9.84), turns out to be much
+less than in the case of the rapid fluctuations (9.73) and (9.74). Apparently, the
+reason for this is that in a static random magnetic field with strong longitudinal
+
+\footnoterule
+$^*$ We note that in the case of two-dimensional diffusion with the local tensor $D_{ij} = D_{\parallel} H_i H_j / H^2$
+$+ D_{\perp} (\delta_{ij} - H_i H_j / H^2)$ ($i, j = 1, 2$) for a statistically uniform and isotropic random static field
+$\boldsymbol{H}$ an exact solution of the problem of averaging the diffusion equation, $D_{ij}^{\mathrm{eff}} = \sqrt{D_{\perp} D_{\parallel}} \delta_{ij}$, has
+been found in Ref. [40].
+
+% Source book page 406
+(local) diffusion the compound-diffusion process introduced phenomenologically in
+Ref. [41] actually takes place. It is a combination of two independent random walks,
+diffusion of the particle along a field line and a random walk of the field line itself.
+During a time $t$ the particle travels along the field line over a distance $s \sim D_{\parallel}t$. At
+the same time the field line is shifted by $(\Delta r_{\perp})^2 \sim A^2 L s$ in the direction transverse
+to $\boldsymbol{H}_0$. Consequently, the average transverse displacement of the particle during
+this motion grows as $\Delta r_{\perp} \propto t^{1/4}$ (during ordinary diffusion we have $\Delta r_{\perp} \propto t^{1/2}$).
+Therefore, we obtain $D_{\perp}^{\text{eff}} \sim (\Delta r_{\perp})^2/t \to 0$ for $t \to \infty$. Formally compound diffusion
+of particles in a weak static random field is described by Eq. (9.67) in which in this
+case we have to take into account the underlined terms and we have to assume that
+$U_{ijmn}(\tau, \hat{\boldsymbol{k}}) = V_{ijmn}(\boldsymbol{k})$ and $D_{ij} = D_{\parallel} H_i H_j / H^2$.
+
+If there is local transverse diffusion ($D_{\perp}$, $D_{\text{A}} \neq 0$) or a nonstatic random mag-
+netic field ($\tau_c \neq \infty$), the compound-diffusion process is disrupted, since the particle
+escapes from the tube of correlated field lines and forgets the information on its pre-
+ceding trajectory. Another effective way of disrupting compound diffusion results
+from the exponential divergence of initially close static field lines of the random
+magnetic field [41a, 42]. If two field lines originate at two points which are at a
+distance $r_0 \ll L$, then their separation grows to a distance of order $L$, i.e., they
+become uncorrelated at a distance
+\begin{equation*}
+s_c \sim (L/A^2) \ln(L/r_0). \tag{9.85}
+\end{equation*}
+A similar divergence of trajectories is typical in problems of turbulent diffusion [43,
+44]. The estimate (9.85) is correct for isotropic turbulence and for one distinct
+scale $L$ of the random magnetic field. For an extended power-law spectrum of
+inhomogeneities $W(k) \propto k^{-2+\epsilon}$ ($\epsilon > 0$) the field lines diverge even more rapidly
+[45, 46], namely at
+\begin{equation*}
+s_c \sim L/A^2. \tag{9.86}
+\end{equation*}
+In the following way we can estimate qualitatively the coefficient of diffusion of
+strongly magnetised particles transverse to the average field [41a]. At a distance $s_c$
+the field line shifts by $r_{\perp} \sim \sqrt{A^2 L s_c}$ in the transverse direction. The particle travels
+the distance $s_c$ in a time $\tau_c \sim s_c^2/D_{\parallel}$. Consequently, the corresponding transverse
+diffusion coefficient is (without the $D_{\perp}$ term on the right-hand side taken into
+account)
+\begin{equation*}
+D_{\perp}^{\text{eff}} \sim \frac{r_{\perp}^2}{\tau_c} \sim A^2 D_{\parallel} \frac{L}{s_c}. \tag{9.87}
+\end{equation*}
+If we use Eq. (9.85) for the quantity $s_c$, then we can estimate the value of $r_0$ from
+the relation
+\begin{equation*}
+\frac{r_0^2}{D_{\perp}} \sim \frac{s_c^2}{D_{\parallel}} \tag{9.88}
+\end{equation*}
+(the value $r_0 \neq 0$ results from slow local transverse diffusion of the particles).
+
+As a result, for a spectrum of inhomogeneities of the large-scale random field
+with one distinct scale Eqs. (9.85), (9.87), and (9.88) lead to the relation
+\begin{equation*}
+D_{\perp}^{\text{eff}} \sim D_{\perp} x \Psi(x), \tag{9.89}
+\end{equation*}
+
+% Source book page 407
+where $x = A^2 \sqrt{D_{\parallel}/D_{\perp}}$ and the function $\Psi$ is determined from the equation $\Psi \ln \Psi = x$.
+
+For an extended spectrum of inhomogeneities Eqs. (9.86) and (9.87) give
+\begin{equation*}
+D_{\perp}^{\mathrm{eff}} \sim A^4 D_{\parallel} \tag{9.90}
+\end{equation*}
+(a more precise analysis shows that the numerical coefficient in the last formula is of order 0.1).
+
+We note that for $x \gg 1$ the result of the calculations by Eq. (9.89) differs little from (9.90).
+
+The problem of transverse diffusion of strongly magnetised particles in the presence of a large-scale random static magnetic field arose in applications to problems of the transport of cosmic rays and of the transport of particles and heat in tokamaks; a detailed discussion of this can be found in the original papers and in the review articles Refs. [38, 41a, 42, 103--109]. The mathematical aspects of the problem of averaging the diffusion transport equation are given in the review Ref. [110].
+
+In the conditions of the interstellar medium the relations (9.89) and (9.90) with more precisely determined numerical coefficients and for a turbulence level $A^2 \sim 1$ on a fundamental scale $L \sim 100~\mathrm{pc}$ lead to the estimate
+\begin{equation*}
+D_{\perp}^{\mathrm{eff}} \sim 0.1 D_{\parallel}. \tag{9.91}
+\end{equation*}
+
+Therefore, if for the energy of 1 GeV we have the value $D_{\parallel} \approx 3 \cdot 10^{28}~\mathrm{cm}^2/\mathrm{s}$, then we obtain $D_{\perp}^{\mathrm{eff}} \approx 3 \cdot 10^{27}~\mathrm{cm}^2/\mathrm{s}$. The effect of slow fluctuations in time of the large-scale field gives in accordance with the estimate (9.84) $D_{\perp}^{\mathrm{eff}} \sim A^2 L v_{\mathrm{A}} \sim 10^{27}~\mathrm{cm}^2/\mathrm{s}$, i.e., approximately the same value. With increasing energy the value of $D_{\parallel}$ increases and the divergence mechanism of the field lines, which leads to (9.91), apparently dominates.
+
+On the whole, we can state that strong large-scale inhomogeneities of the galactic magnetic field indeed have a significant effect on establishing the isotropy of the diffusion tensor of cosmic rays which locally is extremely anisotropic. In this case we expect the ratio $D_{\perp}^{\mathrm{eff}}/D_{\parallel} \gtrsim 0.1$. Taking into account that the structure of the regular galactic magnetic field is very complicated and not yet determined with sufficient precision, the global diffusion tensor of cosmic rays in the Galaxy can be considered isotropic in first approximation. In this book we have mainly applied this approximation in Chapters III and V in constructing galactic diffusion models of the propagation of cosmic rays.
+
+\section{Large-scale motion of the medium and the transport of cosmic rays}
+
+In deriving the diffusion equation (9.37) we assumed that the medium in which the waves propagate is at rest. Now we shall take into account possible slow (with velocity $u \ll v$) movements of the medium, assuming that the typical scale of variation of the quantity $u(r)$ is much larger than the path length of the particles with respect to scattering.
+
+% Source book page 408
+Let the regular magnetic field $\boldsymbol{H}_0$ be uniform and directed along the $z$ axis,
+and let weak magnetohydrodynamic waves which resonantly scatter the particles
+propagate along the field. Let us first assume that the plasma also moves only along
+the field:
+\begin{equation*}
+\boldsymbol{u} = \boldsymbol{H}_0/|\boldsymbol{H}_0| u_z. \tag{9.92}
+\end{equation*}
+As usual the distribution function of cosmic-ray particles in a reference system
+at rest obeys Eq. (9.1):
+\[
+\partial f/\partial t + (\boldsymbol{v} \cdot \nabla)f + Ze \left(\vec{\mathcal{E}} + \frac{\boldsymbol{v}}{c} \times \boldsymbol{H}\right) \cdot \partial f/\partial \boldsymbol{p} = 0.
+\]
+Transforming the fields associated with the waves propagating in the medium from
+the reference system moving with the velocity $u_z$ to the system at rest we discover
+that up to terms of order $u/c$ and $v_{\text{A}}/c$ inclusive the magnetic field remains un
+changed, but the electric field of a wave of type $\alpha$ (with the frequency $\omega^\alpha(k)$ in the
+system moving with the medium) is equal to
+\begin{equation*}
+\vec{\mathcal{E}}^\alpha = -\frac{1}{c} \left(\frac{\omega^\alpha(k)}{k} + u_z\right) \left(\frac{\boldsymbol{H}_0}{|\boldsymbol{H}_0|} \times \boldsymbol{H}_1^\alpha\right). \tag{9.93}
+\end{equation*}
+The frequency of the wave in the rest system of reference is equal to $(\omega^\alpha(k) + ku_z)$,
+and the wave vector does not change. By and large, it is easy to see that the
+whole derivation of the quasilinear equation (9.28) remains valid, but the frequency
+$\omega^\alpha(k)$ should now be replaced by $(\omega^\alpha(k) + ku_z)$. The transformation to the diffusion
+approximation follows the same procedure as used for transforming Eq. (9.28) to
+Eq. (9.37). The diffusion equation takes the form
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \frac{\partial}{\partial z} D_{zz} \frac{\partial f_0}{\partial z} + \frac{1}{3p^2} \frac{\partial [p^3(u_z + u_{\text{w}})]}{\partial p} \frac{\partial f_0}{\partial z} - \frac{\partial (u_z + u_{\text{w}})}{\partial z} \frac{p}{3} \frac{\partial f_0}{\partial p} = \frac{1}{p^2} \frac{\partial}{\partial p} p^2 D_{pp} \frac{\partial}{\partial p} f_0. \tag{9.94}
+\end{equation*}
+As before, the velocity $u_{\text{w}}$ and the coefficients $D_{zz}$ and $D_{pp}$ are determined by Eqs.
+(9.38)--(9.40).
+
+The particle flux is equal to
+\begin{equation*}
+J_z = \frac{v}{2} \int_{-1}^1 \text{d}\mu \, \mu \, \delta f = -D_{zz} \frac{\partial f_0}{\partial z} - \frac{u_z + u_{\text{w}}}{3} p \frac{\partial f_0}{\partial p}. \tag{9.95}
+\end{equation*}
+Now, let us consider the case in which the medium also moves transversely to
+the magnetic field. Such motion is possible due to drift. We shall assume that drift
+results only from the action of the electric field $\vec{\mathcal{E}}_0 \perp \boldsymbol{H}_0$. Then the hot plasma and
+the cosmic rays also drift transversely to the field with the velocity$^*$
+\begin{equation*}
+\boldsymbol{u}_\perp = c(\vec{\mathcal{E}}_0 \times \boldsymbol{H}_0)/|\boldsymbol{H}_0|^2. \tag{9.96}
+\end{equation*}
+
+\footnoterule
+$^*$Theoretically drift is also possible due to spatial inhomogeneities of the system or due to gravi
+tational forces. In particular, it is easy to see that only under the condition $u_\perp \gg v_{Ti} r_{Hi} (\nabla_\perp n_i/n_i)$
+(for a constant temperature of the ions) can we neglect the drift of the hot plasma resulting from
+the gradient of its density transverse to the field $\boldsymbol{H}_0$ compared to the drift due to the electric field.
+
+% Source book page 409
+We assume that the large-scale field $\vec{\mathcal{E}}_0$ changes slowly and does not contribute
+to the scattering of cosmic-ray particles.
+
+If, as before, the scattering of the particles is due to weak waves propagating in
+the moving medium along the field $\boldsymbol{H}_0$, then we have in the rest system in addition
+to the large-scale electric field (see Eq. (9.96))
+\begin{equation*}
+\vec{\mathcal{E}}_0 = (1/c)(\boldsymbol{H}_0 \times \boldsymbol{u}_\perp)
+\tag{9.97}
+\end{equation*}
+and the electric field defined by Eq. (9.93) also the longitudinal field
+\begin{equation*}
+\vec{\mathcal{E}}_\parallel^\alpha = (1/c)(\boldsymbol{H}_1^\alpha \times \boldsymbol{u}_\perp).
+\tag{9.98}
+\end{equation*}
+The latter leads to scattering of the cosmic-ray particles at the zeroth cyclotron
+harmonic (see Eqs. (9.18) and (9.23)). However, as follows from the resonance con-
+dition (9.23), this scattering is only realised for particles with pitch angles $\theta \approx \pi/2$
+(more precisely, for $\mu = v_{\text{A}}/v$) and in practice does not add to the diffusion of the
+cosmic rays.
+
+Including the effect of the field $\vec{\mathcal{E}}_0$ changes the basic equation (9.9), which now
+takes the form (symbolically we present Eq. (9.9) in the form $\widehat{\mathcal{L}}\langle f \rangle = 0$):
+\begin{equation*}
+\widehat{\mathcal{L}}\langle f \rangle + Ze\vec{\mathcal{E}}_0 \cdot \frac{\partial \langle f \rangle}{\partial \boldsymbol{p}} = 0
+\tag{9.99}
+\end{equation*}
+or with the relation (9.97) taken into account
+\begin{equation*}
+\widehat{\mathcal{L}}\langle f \rangle + \frac{Ze}{c}(\boldsymbol{H}_0 \times \boldsymbol{u}_\perp) \cdot \frac{\partial \langle f \rangle}{\partial \boldsymbol{p}} = 0.
+\tag{9.100}
+\end{equation*}
+
+Since we are only interested in the case of rather slow motion, $u_\perp \ll v$, we
+can consider the second term in Eq. (9.100) as a perturbation, which gives a small
+correction $\Delta f$ to the distribution function, $\langle f \rangle = \langle f \rangle_0 + \Delta f$ (here we have denoted
+the solution of the equation $\widehat{\mathcal{L}}\langle f \rangle = 0$ by $\langle f \rangle_0$). In this case the correction $\Delta f$ is
+determined from the equation
+\begin{equation*}
+\widehat{\mathcal{L}}\Delta f + \frac{Ze}{c}(\boldsymbol{H}_0 \times \boldsymbol{u}_\perp) \cdot \frac{\partial \langle f \rangle_0}{\partial \boldsymbol{p}} = 0,
+\tag{9.101}
+\end{equation*}
+which in first approximation can be presented in the form
+\begin{equation*}
+\frac{Ze}{c}(\boldsymbol{v} \times \boldsymbol{H}_0) \cdot \frac{\partial \Delta f}{\partial \boldsymbol{p}} + \frac{Ze}{c}(\boldsymbol{H}_0 \times \boldsymbol{u}_\perp) \cdot \frac{\partial f_0}{\partial \boldsymbol{p}} = 0.
+\tag{9.102}
+\end{equation*}
+
+From this we find
+\begin{equation*}
+\Delta f = -\frac{\boldsymbol{u}_\perp \cdot \boldsymbol{p}}{v} \frac{\partial f_0}{\partial p}.
+\tag{9.103}
+\end{equation*}
+
+% Source book page 410
+The last expression shows that in the system there is a flux of cosmic rays transverse
+to the regular magnetic field:
+\begin{equation*}
+J_{\perp} = \frac{1}{4\pi} \int \Delta f v_{\perp} \, d\Omega = -\frac{u_{\perp}}{3} p \frac{\partial f_0}{\partial p}
+\tag{9.104}
+\end{equation*}
+(which agrees with the usual expression for the flux resulting from the Compton--Getting effect, see \S 1 of Chapter II).
+
+In the diffusion approximation the distribution function with the correction
+(9.103) taken into account is given by the expression (see (9.36))
+\begin{equation*}
+\langle f \rangle = \overline{f} + \Delta f = f_0 + \delta f + \Delta f.
+\tag{9.105}
+\end{equation*}
+
+The diffusion equation for the function $f_0$ takes the form
+\begin{equation*}
+\begin{aligned}
+\frac{\partial f_0}{\partial t} - \nabla_i D_{ij} \nabla_j f_0 &+ \frac{1}{3p^2} \frac{\partial [p^3 (u + u_w)]}{\partial p} \cdot (\nabla f_0) \\
+&- \frac{\nabla \cdot (u + u_w)}{3} p \frac{\partial f_0}{\partial p} = \frac{1}{p^2} \frac{\partial}{\partial p} p^2 D_{pp} \frac{\partial f_0}{\partial p},
+\end{aligned}
+\tag{9.106}
+\end{equation*}
+where
+\[
+D_{ij} = D_{\parallel} h_i h_j, \quad u_w = u_w h, \quad h = H_0 / |H_0|.
+\]
+
+The velocity $u_w$, the spatial diffusion coefficient $D_{\parallel}$ along the field and the momen\-tum diffusion coefficient $D_{pp}$ are determined by Eqs.\ (9.38)--(9.40). Instead of the
+notation $D_{zz}$ we now use $D_{\parallel}$. The diffusion equation in the form of Eq.\ (9.106) was
+obtained for the first time in Ref.~[27].
+
+The particle flux is equal to
+\begin{equation*}
+J_i = -D_{\parallel} h_i h_j \nabla_j f_0 - \frac{u_i + h_i u_w}{3} p \frac{\partial f_0}{\partial p}.
+\tag{9.107}
+\end{equation*}
+
+If $W^+(k)$ and $W^-(k)$, which are the energy densities of the magnetohydrodynamic
+waves that scatter the particles propagating along and opposite to the field, respec\-tively, are equal, then $u_w = 0$ and Eq.\ (9.106) takes the form
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \nabla_i D_{ij} \nabla_j f_0 + (u \cdot \nabla) f_0 - \frac{\nabla \cdot u}{3} p \frac{\partial f_0}{\partial p} = \frac{1}{p^2} \frac{\partial}{\partial p} p^2 D_{pp} \frac{\partial f_0}{\partial p}.
+\tag{9.108}
+\end{equation*}
+
+If the waves propagate only in one direction (along the field with $+v_A h$ and
+opposite to the field with $-v_A h$), then we obtain
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \nabla_i D_{ij} \nabla_j f_0 + (u \pm v_A h) \cdot \nabla f_0 - \frac{\nabla \cdot (u \pm v_A h)}{3} p \frac{\partial f_0}{\partial p} = 0.
+\tag{9.109}
+\end{equation*}
+
+A detailed discussion of the diffusion of relativistic charged particles in random
+electromagnetic fields analysed by various methods and in various approximations
+
+% Source book page 411
+can also be found in Refs. [7--9, 11a, 12, 13, 24, 37a, 47--52]. The case of a medium moving with a relativistic velocity ($u \sim c$) is considered in Ref. [52a].
+
+We should note that initially (after the work of Fermi on the theory of stochastic acceleration of cosmic rays) a diffusion-type equation for cosmic rays was obtained phenomenologically [2, 53--60], and only later was a consistent kinetic approach developed for this problem.
+
+Equations (9.106)--(9.109) are the basic equations of the propagation of cosmic rays in the diffusion approximation and, in particular, they are often used in this book.
+
+We note that in the case in which the large-scale motion of the medium with velocity $u$ is random in nature Eq. (9.106), after averaging over the distribution of these random velocities should describe turbulent diffusion of the cosmic rays. In this case it is in principle possible that the diffusion coefficient $D_{zz}$ for small-scale pulsations is relatively small and that there is transport of cosmic rays by turbulence in the Galaxy [61]. The coefficient of turbulent diffusion can be estimated as
+\begin{equation*}
+D_t \sim L u_t / 3, \tag{9.110}
+\end{equation*}
+where $L$ and $u_t$ are the fundamental scale of the turbulence and the velocity on the fundamental scale (for a systematic description of turbulent diffusion in statistical hydrodynamics see Refs. [43, 62]). The diffusion coefficient $D_t$ does not depend on the energy of the particles, so that the observed decrease with energy of the fraction of secondary nuclei in cosmic rays should apparently be attributed to another mechanism involved in the propagation of the particles in the vicinity of the sources. In this case the necessary value of the coefficient in the halo is $D_t \sim 10^{29} \mathrm{cm}^2/\mathrm{s}$, which for a fundamental scale of $L \sim 100 \mathrm{pc}$ implies the value $u_t \sim 10^9 \mathrm{cm}/\mathrm{s}$, which is of course excluded. In the vicinity of the galactic disc the value of the diffusion coefficient may be less, up to $10^{27} \mathrm{cm}^2/\mathrm{s}$, but in this case the required velocity $u_t \sim 10^2 \mathrm{km}/\mathrm{s}$ is very high. Apparently, the value $D_t \sim 10^{27} \mathrm{cm}^2/\mathrm{s}$ is still not excluded (in view of the required values of $L$ and $u_t$). However, there arise other difficulties. In particular, the diffusion coefficient $D_{zz}$ should be less than the turbulence coefficient $D_t$ and, if the required value of $D_{zz}$ is due to scattering on magnetohydrodynamic waves, then (for $\nu_\mu^+ \nu_\mu^- \neq 0$) there is a significant stochastic acceleration in the interstellar medium (see the discussion at the end of \S 3 of this chapter) which conflicts with the observed energy dependence of the fraction of secondary nuclei in cosmic rays for $\epsilon \gtrsim 3 \mathrm{GeV}/\mathrm{nucleon}$. Another difficulty of this scheme is that the coefficient of turbulent diffusion which is theoretically required for generating a large-scale galactic magnetic field is of the order of $10^{26} \mathrm{cm}^2/\mathrm{s}$ [62]. For the problem of the diffusion of cosmic rays in the Galaxy this value is too small. On the whole it seems that diffusion due to large-scale random motion of the interstellar medium can hardly be the main mechanism of the transport of cosmic rays in the Galaxy.
+
+\section{Collective effects}
+
+Let us give a few examples where cosmic rays substantially change the properties
+
+% Source book page 412
+of the medium in which they propagate and where the approximation used so far
+of the motion of separate particles in given fields cannot be applied.
+
+The energy density of cosmic rays in the Galaxy is approximately equal to the
+energy density of the magnetic field and to the energy density of turbulent motion
+of the interstellar medium. Therefore, relativistic particles should be an important
+dynamical factor in the interstellar medium. In particular, they are important in
+maintaining the equilibrium in the system comprising the interstellar gas, the mag-
+netic field, and the cosmic rays, which is embedded in the gravitational field of the
+stars of the Galaxy [5, 6, 63--65a].$^*$
+
+In the simplest case the equilibrium condition in the direction transverse to the
+galactic plane has the form
+\begin{equation*}
+\frac{\partial}{\partial z} \left( P_g + P_{\mathrm{c.r.}} + \frac{H_0^2}{8\pi} + \frac{H_t^2}{24\pi} \right) = -\rho(z)g(z).
+\tag{9.111}
+\end{equation*}
+Here, $P_g = \rho v_{Tz}^2$ is the pressure of the gas ($\rho$ is the density of the medium and $v_{Tz}$
+is the total root-mean-square random velocity of the gas in the $z$ direction), $P_{\mathrm{c.r.}}$ is
+the pressure of the cosmic rays, and $g$ is the gravitational acceleration. The regular
+magnetic field $H_0$ is assumed to be uniform and directed along the galactic plane;
+$H_t$ is the random, on average isotropic, component of the galactic magnetic field.
+For our Galaxy the characteristic size of the equilibrium halo is not less than a few
+kiloparsecs (see Refs. [64a])
+
+This equilibrium may turn out to be unstable with respect to the development
+of instabilities of the Rayleigh--Taylor type. In this case a small distortion of the
+magnetic field lines is enhanced due to gas flowing along them, and rising arcs of
+the magnetic field are formed.
+
+The instabilities are investigated in the framework of the usual system of equa-
+tions of magnetic hydrodynamics taking into account the action of the external
+gravitational field of the stars and the pressure of the cosmic rays. If we assume
+that the pressure of the cosmic rays remains constant in a given tube of correlated
+magnetic field lines and that the cosmic rays are confined to the tube, then the
+system turns out to be unstable for a rather small polytropic index $\gamma < \gamma_c$ of the
+interstellar gas [63], where
+\begin{equation*}
+\gamma_c(\eta = 0) = 1 + \frac{\alpha/2 + \beta + (\alpha + \beta)^2}{1 + 3\alpha/2 + \beta}
+\tag{9.112}
+\end{equation*}
+(for a perturbation of infinite length). Here, $\alpha = H_0^2/8\pi P_g$, $\beta = P_{\mathrm{c.r.}}/P_g$, and
+$\eta = H_t^2/24\pi P_g$.
+
+Using the diffusion approximation for describing the propagation of cosmic rays
+in the interstellar medium (see Eq. (9.130) below) we obtain another expression for
+the critical index [65a]:
+\begin{equation*}
+\gamma_c = 1 + \alpha \frac{1/2 + \alpha + \beta}{1 + 3\alpha/2 + \beta + \eta}.
+\tag{9.113}
+\end{equation*}
+
+\noindent\rule{4cm}{0.4pt}
+
+\noindent $^*$The assumption of the presence of a hydrostatic equilibrium may be incorrect at large heights
+above the galactic plane, $z \gtrsim 10 \mathrm{\ kpc}$, where the motion of the gas may have the character of a
+galactic wind, see the discussion in \S 11 of Chapter III.
+
+% Source book page 413
+
+Diffusion has a significant effect on the process of the development of instablities. In this case it is important whether the cosmic rays are dragged along by the motion of the interstellar gas (which is possible at a rather small diffusion coefficient) or move independently (for more details see Ref.~[65a]).
+
+The development time of perturbations in an unstable system is of the same order of magnitude as the time of free fall for a gas onto the galactic plane. It is approximately $10^7$ years for the gaseous disc and $10^8$ years for the halo. The role of instabilities of the Rayleigh--Taylor type in the process of star formation is discussed in Ref.~[66].
+
+So far the final stage of the development of the instabilities remains insufficiently clear. Possibly, the instability is stabilised by the finite curvature of the field lines [67] or gives rise to turbulence [68]. In any case, a large-scale random component of the galactic magnetic field is generated which plays an important role in the propagation of cosmic rays. We also note that a similar instability may turn out to be important in the mechanism of establishing approximate equipartition between the energy densities of cosmic rays and of the interstellar magnetic field acting as an unusual valve releasing relativistic particles from the Galaxy when their pressure is too high.
+
+Let us now consider another type of instability which arises in the interaction of cosmic rays with the interstellar medium [3, 4, 69]. It concerns the so-called stream instabilities which arise when fast charged particles move in a medium and have been much investigated in plasma physics [16--18, 70]. By amplifying weak initial fluctuations (for instance thermal ones) in a plasma, the instability causes a substantial level of turbulent pulsations, at which the particles scatter, which restricts the velocity of the flux. With a view to the problem of the escape of cosmic rays from the Galaxy, let us restrict ourselves to a small anisotropy in the distribution function of fast particles. The density of cosmic rays is much less than the density of the background plasma and, therefore, it is first of all of interest to consider the case in which the dispersion relations for the waves in the interstellar medium vary weakly and the presence of the cosmic-ray flux results in a small imaginary part of the frequency $\omega^\alpha(k)$ of the wave. It turns out that an instability develops when the cosmic rays move with a bulk velocity greater than the phase velocity of the waves in the same direction. In essence, there occurs a maser-like generation of oscillations due to the anisotropy in the distribution function of the fast particles.
+
+In the same way as in the investigation of the scattering of fast particles, in order to simplify the calculations it is convenient to consider two limiting cases of the generation of waves (see Ref.~[16] and \S 1 of this chapter). If the wavelength is much less than the Larmor radius of the particle in the external magnetic field (more precisely, the nonmagnetisation condition is fulfilled, if $k_\perp v_\perp / \omega_H \gg 1$), then we may assume that during the interaction the particles move in a straight line and the waves are excited by them at high harmonics, $s \sim k_\perp v_\perp / \omega_H$. (In fact the interaction takes place via the Cherenkov mechanism.) In the opposite case, $k_\perp v_\perp / \omega_H \ll 1$, the particles are magnetised and the waves are excited at the lowest harmonics ($s = 0, \pm 1$).
+
+% Source book page 414
+The analysis of the instability of the various types of oscillations in the interstellar
+medium [21] shows that the generation of high-frequency waves, Langmuir and
+whistler waves, by slightly anisotropic fluxes of relativistic protons and ions is not
+effective in view of the relatively strong damping of these waves. Moreover, the
+resulting fluctuations of the electromagnetic field have little effect on the scattering
+of the cosmic rays and on making them isotropic. The situation is different for the
+case of an instability of magnetohydrodynamic waves (see for more details Refs. [4,
+6]). In this case the largest growth factor is achieved for waves propagating along
+the magnetic field (the interaction takes place via a cyclotron resonance at the first
+harmonic):
+\begin{equation*}
+\begin{aligned}
+\Gamma_{\text{c.r.}}(k) = & \text{Im}\,\omega(k) = \frac{Z^2\pi^2e^2v_{\text{a}}^2}{2c^2} \int \int p^2 \, \text{d}p \, \text{d}\mu \, (1 - \mu^2)v \\
+& \times \left[ \frac{\partial \bar{f}(p, \mu)}{\partial p} + \left( \frac{kv}{\omega^{\alpha}(k)} - \mu \right) \frac{1}{p} \frac{\partial \bar{f}(p, \mu)}{\partial \mu} \right] \delta \! \left( kv\mu \pm \frac{ZeHc}{E} \right)
+\end{aligned}
+\tag{9.114}
+\end{equation*}
+(we assume that $v \gg v_{\text{A}}$). From this we obtain
+\begin{equation*}
+\Gamma_{\text{c.r.}}(k) = \frac{\gamma - 1}{\gamma} \frac{\pi}{4} \left| \frac{Z}{Z_i} \omega_{Hi} \right| \frac{N_{\text{c.r.}}(> p_{\text{res}})}{n_i} \left( \frac{u_0}{v_{\text{A}}} - 1 \right).
+\tag{9.115}
+\end{equation*}
+Here, $N_{\text{c.r.}}(> p_{\text{res}})$ is the density of cosmic rays with momenta larger than the value
+of the resonance momentum $p_{\text{res}}$ for a given wave number $k$:
+\begin{equation*}
+p_{\text{res}} = \left| \frac{ZeH}{ck} \right| = \left| \frac{Z}{Z_i} \frac{m_i\omega_{Hi}}{k} \right|.
+\tag{9.116}
+\end{equation*}
+$Z_i$, $n_i$, and $\omega_{Hi}$ are the charge, the ion density, and the ion gyrofrequency of the
+background plasma. In deriving Eq. (9.115) it was assumed that the cosmic-ray
+distribution function has the form
+\begin{equation*}
+\bar{f}(p, \mu) = f_0(p)(1 + \delta\mu) = f_0(p) - \frac{u_0}{v} p \frac{\partial f_0(p)}{\partial p} \mu,
+\tag{9.117}
+\end{equation*}
+which corresponds to the isotropic distribution function $f_0(p)$ in the coordinate
+system moving with velocity $u_0 \ll v$ with respect to an observer (compare with Eq.
+(9.32)). In calculating the coefficient in Eq. (9.115) it has been assumed that the
+momentum spectrum of the cosmic rays has a power-law form, i.e.,
+\begin{equation*}
+N_{\text{c.r.}}(> p) = 4\pi \int_p p^2 \, \text{d}p \, f_0(p) \propto p^{-\gamma+1}, \quad \gamma > 1.
+\tag{9.118}
+\end{equation*}
+We note that in the laboratory system the distribution function (9.117) results in
+the following value of the bulk velocity of the flux
+\begin{equation*}
+\langle v\mu \rangle_{\mu} = \frac{v\delta}{3} = -u_0 \frac{1}{3} \frac{\text{d}\ln f_0}{\text{d}\ln p} = \frac{\gamma + 2}{3} u_0.
+\tag{9.119}
+\end{equation*}
+
+% Source book page 415
+Equation (9.115) shows that an instability arises when $u_0 > v_{\rm A}$. For $u_0 < v_{\rm A}$ the waves die down. The case $u_0 = v_{\rm A}$ corresponds to a stationary state (in agreement with Eq. (9.32), which shows that in this case the distribution function does not change either).
+
+Thanks to the resonance character of the interaction of the particles with the waves, for the particle spectrum (9.118) which decreases with growing momentum the growth factor (9.115) of the waves decreases with increasing wavelength ($\lambda = 2\pi/k$) as
+\begin{equation*}
+\Gamma_{\rm c.r.}(k) \propto k^{\gamma-1}.
+\tag{9.120}
+\end{equation*}
+If the spectrum of cosmic rays has a sharp maximum at $p = p_*$ and decreases for $p < p_*$, then for $k > k_* = |ZeH/cp_*|$ the growth factor increases with increasing wavelength:
+\begin{equation*}
+\Gamma_{\rm c.r.}(k) \propto 1/k \quad (k > k_*).
+\tag{9.121}
+\end{equation*}
+In deriving Eq. (9.114) for the growth factor of the waves we have assumed that the condition $\Gamma_{\rm c.r.} \ll \omega(k)$ is fulfilled; it comes down to the inequality
+\begin{equation*}
+w_{\rm c.r.}\delta \ll H_0^2/4\pi;
+\tag{9.122}
+\end{equation*}
+$w_{\rm c.r.}$ is the cosmic-ray energy density. In the case that the inequality has the opposite sign, an aperiodic instability develops in the system.
+
+To determine the role of the stream instability in exciting waves in the interstellar medium we have to take into account dissipation processes of the waves. It turns out that for those regions of the interstellar gas in which there are neutral atoms, for clouds and for the intercloud medium with a temperature up to $10^4$ K, the damping of magnetohydrodynamic waves is mainly due to collisions of ions with neutral atoms. As a result, for the cosmic-ray spectrum observed on Earth the generation of Alfv\'{e}n and magnetosonic waves by a slightly anisotropic flux (i.e., for $u_0 \ll v$ or $\delta \ll 1$) turns out to be possible only for a particle energy not higher than approximately $100$ GeV [71]. We note that for a value $H = 5 \cdot 10^{-6}$ Oe of the interstellar magnetic field the wavelengths of the waves, resonantly excited by particles with energies $100 \text{ MeV} < E_k < 100 \text{ GeV}$, lie in the range $6 \cdot 10^{11} \text{ cm} < \lambda < 4 \cdot 10^{14} \text{ cm}$. In those regions in which the gas is practically completely ionised, i.e., at great heights in the halo and for the coronal phase with a temperature of $T \sim 10^6$ K, the dissipation of the waves is determined by collisionless absorption (Landau damping), by decay of the waves, and by nonlinear scattering on thermal ions. On the whole it turns out that in these cases instability only develops for particles with energies not larger than $10^3$ GeV (for $\delta \ll 1$) [4, 6, 29, 72]. For the problem of the scattering and diffusion of cosmic rays in the interstellar medium, which we are primarily interested in, stream instabilities could act as follows: cosmic rays escaping from the Galaxy cause an instability and the excitation of waves; in turn, these waves should scatter the particles and diminish the average escape velocity of the cosmic-rays to $u_0 \sim v_{\rm A}$. Thus, a high anisotropy would also explain the long containment of the cosmic rays in the Galaxy. However, as indicated above, such a picture can apparently only be correct for particles with energies $E \lesssim 100$ GeV. The density of particles with
+
+% Source book page 416
+higher energies is too small to excite waves in the corresponding resonance region
+of wavelenghs, and the scattering of particles outside the resonance region on waves
+generated by cosmic rays of low energy is not effective. Thus, stream instabilities
+cannot be the main mechanism determining the propagation of galactic cosmic rays
+over a broad range of energies (we recall that it requires the effective scattering of
+the particles at least up to energies of $10^{15}$--$10^{17}$ eV).
+
+In the energy region $E < 100$ GeV a stream instability could in principle deter-
+mine transport of cosmic rays from the Galaxy. We assume that the generation of
+waves with the growth factor (9.114) under stationary conditions is compensated
+by nonlinear scattering of the waves on ions or by decay of the waves. Then we
+obtain
+\begin{equation*}
+\Gamma_{\mathrm{nl}} + \Gamma_{\mathrm{c.r.}} = 0. \tag{9.123}
+\end{equation*}
+As an estimate we assume that
+\begin{equation*}
+\Gamma_{\mathrm{nl}} \sim -4\pi v_{\mathrm{A}} k^{2} W(k) / H^{2} \tag{9.124}
+\end{equation*}
+(actually $\Gamma_{\mathrm{nl}}$ depends on the derivative $\partial W(k)/\partial k$; see, for instance, Refs. [16, 73];
+we assume that the spectrum $W(k)$ has a power-law behaviour). The derivative
+$\partial \bar{f}/\partial \mu$ entering into Eq. (9.114) can under conditions of strong scattering (more
+precisely, for a small anisotropy $\partial \bar{f}/\partial \mu \ll \bar{f}$) be determined by means of Eq. (9.42).
+As a result, for the power-law particle spectrum (9.118) and on the assumption that
+the gradient $\nabla f_{0}$ is constant we can determine the form of the steady-state spectrum
+of magnetohydrodynamic waves:
+\begin{equation*}
+W(k) \propto k^{-(5-\gamma)/2} \propto k^{-1.15} \tag{9.125}
+\end{equation*}
+(for $\gamma = 2.7$). The anisotropy of the cosmic rays in the ultrarelativistic energy region
+should in this case increase as
+\begin{equation*}
+\delta \propto 1/T_{\mathrm{c.r.}} \propto E^{(\gamma-1)/2} \propto E^{0.85} \tag{9.126}
+\end{equation*}
+(for $\gamma = 2.7$). Here, $T_{\mathrm{c.r.}}$ is the time that the particles stay in the system. In deriving
+the relations (9.125) and (9.126) we assumed that $v_{\mathrm{A}}/v \ll \delta \ll 1$. A more detailed
+discussion of the self-consistent stream-instability problem of cosmic rays in the
+Galaxy can be found in Refs. [4, 6, 21, 29, 72, 73, 74].
+
+If the external sources generate an energy density of waves sufficient to make
+the cosmic rays isotropic at the level $u_{0} \lesssim u_{\mathrm{a}}$ ($\delta \lesssim (\gamma + 2)v_{\mathrm{A}}/v$), then in general
+no stream instability develops; the growth factor (9.114) is negative. In this case
+the cyclotron interaction of the cosmic rays with Alfv\'en and magnetosonic waves
+leads to damping of the waves [75] and to acceleration of the particles, as discussed
+in \S 3. If we exclude the region of the interstellar gas with a very high temperature
+$T \sim 10^{6}$ K (where Landau damping on thermal particles is high) and cold dense
+clouds (where the waves are damped by collisons of ions with neutral atoms), then
+we can say that this mechanism of dissipation could dominate over other known
+mechanisms in the interval of wavelengths $10^{11}$ cm $\lesssim \lambda \lesssim 10^{14}$ cm.
+
+% Source book page 417
+
+It is of interest to consider another limiting case of the interaction of cosmic
+rays with magnetohydrodynamic waves, namely the case in which the wavelength
+is much larger than the path length of the cosmic-ray particles with respect to
+scattering on resonance inhomogeneities [5, 76, 77].
+
+Let us assume that the hot plasma and the magnetic field are described by the
+usual equations of ideal magnetic hydrodynamics with the isotropic pressure $P_{\text{c.r.}}$
+of the cosmic rays taken into account:
+\begin{equation*}
+\begin{aligned}
+&\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \boldsymbol{u}) = 0, \\
+&\rho \left( \frac{\partial \boldsymbol{u}}{\partial t} + (\boldsymbol{u} \cdot \nabla) \boldsymbol{u} \right) = -\nabla P_{\text{g}} - \nabla P_{\text{c.r.}} + \frac{1}{4\pi} (\nabla \times \boldsymbol{H}) \times \boldsymbol{H}, \\
+&\frac{\partial \boldsymbol{H}}{\partial t} = \nabla \times (\boldsymbol{u} \times \boldsymbol{H}), \quad \nabla \cdot \boldsymbol{H} = 0.
+\end{aligned}
+\tag{9.127}
+\end{equation*}
+Here, $\boldsymbol{u}$ is the velocity of the medium ($u \ll c$), and the total energy density of the
+cosmic rays is
+\[
+w_{\text{c.r.,tot}} = 4\pi \int dp \, p^2 E(p) f_0(p)
+\]
+($E(p)$ is the total energy of a particle). The pressure of the cosmic rays is determined
+by the relation
+\begin{equation*}
+P_{\text{c.r.}} = (4\pi/3) \int dp \, p^3 v f_0(p).
+\tag{9.128}
+\end{equation*}
+
+In Ref. [77a] it is shown by means of the kinetic equation for the cosmic rays
+that in the diffusion approximation the ponderomotive force, exerted by fast charged
+particles on a plasma with a stochastic magnetic field, indeed comes down to the
+pressure $P_{\text{c.r.}}$.
+
+We have to add one more equation to the system (9.127) for determining the
+value of $P_{\text{c.r.}}$. Let the isotropic part $f_0$ of the momentum distribution function
+of the cosmic rays obey Eq. (9.108), in which we have omitted for simplicity the
+term corresponding to stochastic acceleration (i.e., we assume that the stochastic
+acceleration is small):
+\begin{equation*}
+\frac{\partial f_0}{\partial t} - \nabla \widehat{D} \cdot \nabla f_0 + (\boldsymbol{u} \cdot \nabla) f_0 - \frac{\nabla \cdot \boldsymbol{u}}{3} p \frac{\partial f_0}{\partial p} = 0.
+\tag{9.129}
+\end{equation*}
+
+By integrating the last equation we can obtain an equation for the energy density
+$w_{\text{c.r.,tot}}$ of the cosmic rays:
+\begin{equation*}
+\partial w_{\text{c.r.,tot}} / \partial t - \nabla \widehat{D} \cdot \nabla w_{\text{c.r.,tot}} + (\boldsymbol{u} \cdot \nabla) w_{\text{c.r.,tot}} + (w_{\text{c.r.,tot}} + P_{\text{c.r.}}) \nabla \cdot \boldsymbol{u} = 0
+\tag{9.130}
+\end{equation*}
+(if the diffusion tensor $\widehat{D}$ depends on the momentum, then its averaged value enters
+into Eq. (9.130); in this case we assume that the form of the function $f_0(p)$ changes
+little during the evolution of the system).
+
+% Source book page 418
+For a given function $f_0$ we can determine the pressure of the cosmic-ray gas
+$P_{\rm c.r.}(w_{\rm c.r.,tot})$ and the relation between small perturbations $\delta P_{\rm c.r.}$ and $\delta w_{\rm c.r.,tot}$.
+The latter is determined by means of Eq.\ (9.129) which for the Fourier component
+$\delta f_0(\omega, \bm{k})$ of a perturbation of the distribution function gives the expression
+\begin{equation*}
+\delta f_0(\omega, \bm{k}) = -\frac{{\rm i}\bm{k}\cdot\delta\bm{u}(\omega, \bm{k})}{3({\rm i}\omega - \bm{k}^2\widehat{D})} p \frac{\partial f_0}{\partial p}.
+\tag{9.131}
+\end{equation*}
+From this we find
+\begin{align}
+\frac{\partial P_{\rm c.r.}}{\partial w_{\rm c.r.,tot}} =& \frac{\sum_i \frac{4}{3}\pi \int {\rm d}p\, p^3 v\, \delta f_{0i}}{\sum_i 4\pi \int {\rm d}p\, p^2 E\, \delta f_{0i}} \nonumber\\
+=& \frac{1}{3} \Biggl[ 1 - \frac{1}{3(w_{\rm c.r.,tot} + P_{\rm c.r.})} \nonumber\\
+&\times \sum_i m_i c^2 \int_{m_i c^2}^\infty {\rm d}E \frac{2E^2 + m_i^2 c^4}{E^3} N_i(E) \Biggr].
+\tag{9.132}
+\end{align}
+In the last formula we have introduced the summation over the various kinds of
+particles (which have different masses and possibly different energy spectra) that
+appear in the composition of the cosmic rays, and we have transformed to the
+differential spectrum of the particles in the total energy $N(E) = (4\pi p^2/v)f_0(p)$.
+
+For a power-law energy spectrum of the cosmic rays $N(E) \propto E^{-\gamma}$ we obtain
+from (9.128) and (9.132)
+\begin{equation*}
+P_{\rm c.r.} = \frac{2}{3\gamma} w_{\rm c.r.,tot}, \quad \mbox{and} \quad \frac{\partial P_{\rm c.r.}}{\partial w_{\rm c.r.,tot}} = \frac{2(5\gamma + 6)}{3(\gamma + 2)(3\gamma + 2)},
+\tag{9.133}
+\end{equation*}
+so that for $\gamma = 2.7$ we obtain
+\begin{equation*}
+P_{\rm c.r.} \approx 0.25 w_{\rm c.r.,tot} \quad \mbox{and} \quad \partial P_{\rm c.r.}/\partial w_{\rm c.r.,tot} \approx 0.27.
+\end{equation*}
+
+We note that for an ultrarelativistic gas (i.e., for a spectrum $N(E)$ which contains
+only particles with energies $E \gg mc^2$) we obtain the well known relations:
+\begin{equation*}
+P = \tfrac{1}{3}w \quad \mbox{and} \quad \partial P/\partial w = \tfrac{1}{3}.
+\end{equation*}
+
+For small perturbations of the pressure and the density of the hot plasma we use
+the relation
+\begin{equation*}
+\partial P_{\rm g}/\partial\rho = v_{\rm s}^2,
+\tag{9.134}
+\end{equation*}
+where $v_{\rm s}$ is the velocity of sound in the gas.
+
+Thus, we obtain the closed system of Eqs.\ (9.127), (9.130), (9.133), and (9.134).\footnote{Usually one assumes that the diffusion of cosmic rays is due to scattering on inhomogeneities
+of the magnetic field with a scale $\lambda$ of the order of the gyroradius of the particles (see \S 3). In the
+interstellar medium for particles with energies around 1 GeV we have $\lambda \sim 10^{12}$\,cm. To obtain a
+diffusion coefficient $D \sim 10^{28}$\,cm$^2$/s it is sufficient to have an energy density of these fluctuations
+of the order of $10^{-6}H^2/8\pi$. It is clear that this weak small-scale turbulence should not be taken
+into account in the system of Eqs.\ (9.127), which is applicable at scales larger than several parsecs.}
+Let us consider weak plane waves propagating along the $z$ axis at an angle $\theta$ with
+
+% Source book page 419
+the external uniform magnetic field. Let us look for perturbations in the form
+$\exp(-i\omega t + ikz)$ restricting ourselves here to the case in which the effect of the
+cosmic rays can be considered as a small perturbation. In this case the presence of
+the cosmic rays does not alter the expressions for the phase velocities of ordinary
+magnetohydrodynamic waves in a compressible medium ($(\omega/k)_{\text{a}} = v_{\text{A}} \cos\theta$ for
+Alfv\'en waves and $(\omega/k)_{\pm} = v_{\pm}$ for fast and slow magnetosonic waves), but it
+determines the damping of the waves.
+
+Considering the term $\nabla P_{\text{c.r.}}$ in Eqs. (9.127) as a perturbation and determining
+it from Eqs. (9.130) and (9.133), we can obtain the damping factor $\Gamma = \text{Im}\,\omega$ for
+the various kinds of waves:
+\begin{equation*}
+\Gamma_{\text{a}} = 0
+\tag{9.135}
+\end{equation*}
+for Alfv\'en waves, and
+\begin{equation*}
+\Gamma_{\pm} = -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{\rho} \frac{D_{zz}k^2}{1 + (D_{zz}k/v_{\pm})^2} \frac{v_{\text{A}}^2 \cos^2\theta - v_{\pm}^2}{2(v_{\text{s}}^2 v_{\text{A}}^2 \cos^2\theta - v_{\text{A}}^4)}
+\tag{9.136}
+\end{equation*}
+for fast and slow magnetosonic waves.
+
+The last formula can be applied on the condition
+\begin{equation*}
+v_{\pm}^2 \gg \frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{\rho},
+\end{equation*}
+and if this condition is not fulfilled, the formula can be applied when $\Gamma_{\pm} \ll kv_{\pm}$.
+In this approximation the Alfv\'en waves are not damped, since their propagation is
+not associated with oscillations of the density of the medium.$^*$
+
+Let us mention two important limiting cases. Let $v_{\text{s}}^2 \ll v_{\text{a}}^2$; then we have
+\begin{equation*}
+\begin{aligned}
+\Gamma_{+} &= -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{4\pi(w_{\text{c.r.,tot}} + P_{\text{c.r.}})}{H^2} \frac{D_{zz}k^2}{1 + (D_{zz}k/v_{\text{A}})^2} \frac{\sin^2\theta}{2}, \\
+\Gamma_{-} &= -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{2\rho v_{\text{s}}^2} \frac{D_{zz}k^2}{1 + (D_{zz}k/v_{\text{s}}\cos\theta)^2}.
+\end{aligned}
+\tag{9.137}
+\end{equation*}
+
+Let $v_{\text{s}}^2 \gg v_{\text{a}}^2$; then we obtain
+\begin{equation*}
+\begin{aligned}
+\Gamma_{+} &= -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{2\rho v_{\text{s}}^2} \frac{D_{zz}k^2}{1 + (D_{zz}k/v_{\text{s}})^2}, \\
+\Gamma_{-} &= -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{\rho v_{\text{s}}^2} \left(\frac{v_{\text{A}}}{v_{\text{s}}}\right)^2 \frac{D_{zz}k^2}{1 + (D_{zz}k/v_{\text{A}}\cos\theta)^2} \frac{\sin^2\theta}{2}.
+\end{aligned}
+\tag{9.138}
+\end{equation*}
+
+Using Eq. (9.137) with the values $w_{\text{c.r.,tot}} = 10^{-12}\,\text{erg/cm}^3$, $H = 3 \cdot 10^{-6}\,\text{Oe}$,
+the diffusion coefficient along the field $D_{\parallel} = 10^{28}\,\text{cm}^2/\text{s}$, $n = 0.1\,\text{cm}^{-3}$, and $T =$
+
+\footnoterule
+$^*$ Long Alfv\'en waves are damped if we take into account the kinematic viscosity $\nu \sim (w_{\text{c.r.}}/$
+$\rho c^2)D$ of the medium resulting from the presence of the cosmic rays. In this case we have $\Gamma_{\text{a}}$
+$\sim -Dk^2 w_{\text{c.r.}}/\rho c^2$ [77]. We assume that $w_{\text{c.r.}}/\rho c^2 \ll 1$.
+
+% Source book page 420
+$10^4\text{ K}$, we obtain (for $\theta \sim 1$) $\Gamma_{\pm} \approx -10^{-16}\text{ s}^{-1}$. Comparing with other dissipation
+mechanisms of magnetosonic waves we can conclude that damping associated with
+the diffusion of cosmic rays dominates for wavelengths $\lambda \gtrsim 1\text{ pc}$. This conclusion
+is also true for other phases of the interstellar gas, for clouds and for the cold
+intercloud phase. For the coronal phase we have $T \sim 10^6\text{ K}$ and $n \sim 3 \cdot 10^{-3}\text{ cm}^{-3}$
+and the damping due to the diffusion of the cosmic rays dominates for wavelengths
+$\lambda > 100\text{ pc}$.
+
+It is easy to show [77, 77b] that the energy lost by the waves enhances the
+energy density of the cosmic rays. In the interstellar medium this mechanism can
+apparently provide of the order of 10\% of the total energy which goes into the
+acceleration of cosmic rays in the Galaxy.
+
+The solution given above of the problem of the interaction of the cosmic rays
+with long magnetohydrodynamic waves, in which the pressure $P_{\text{c.r.}}$ was considered
+as a perturbation, is not always correct. If the energy density $w_{\text{c.r.}}$ is large enough,
+then the presence of relativistic particles can substantially change the values of
+the phase velocities of the propagating perturbations. It turns out that, in the
+framework of the system of Eqs. (9.127), (9.130), (9.133), and (9.134), in this case
+also three types of weakly damped waves propagate in the medium (corresponding
+to the usual Alfv\'en waves, and fast and slow magnetosonic waves, in a medium
+without cosmic rays), but in the dispersion relations for these waves an effective
+velocity of sound $v_{\text{s}}^*$ may enter when the pressure of the cosmic rays is taken into
+account:
+\begin{equation*}
+v_{\text{s}}^{*2} = v_{\text{s}}^2 + \frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{\rho}.
+\tag{9.139}
+\end{equation*}
+This effective velocity of sound appears in the dispersion relations for the waves
+only in the case that relativistic particles are carried along by the motion of the
+hot plasma. For this the following condition has to be fulfilled
+\begin{equation*}
+Dk \ll v_{\text{ph}},
+\tag{9.140}
+\end{equation*}
+where $v_{\text{ph}}$ is the phase velocity of the waves (for more details see Ref. [77]). In this
+case Eq. (9.136) changes into the following (we assume that $\Gamma_{\pm}^* \ll kv_{\pm}^*$):
+\begin{equation*}
+\Gamma_{\pm}^* = -\frac{\partial P_{\text{c.r.}}}{\partial w_{\text{c.r.,tot}}} \frac{w_{\text{c.r.,tot}} + P_{\text{c.r.}}}{2\rho} D_{zz} k^2 \frac{v_{\pm}^{*2} - v_{\text{a}}^2 \cos^2 \theta}{v_{\pm}^{*4} - v_{\text{a}}^2 v_{\text{s}}^{*2} \cos^2 \theta}.
+\tag{9.141}
+\end{equation*}
+If we exclude the case of propagation strictly transverse to the magnetic field, then
+in the interstellar medium the condition (9.140) would be fulfilled only for very long
+waves: $\lambda = 2\pi/k \gtrsim 10\text{ kpc}$ (we assume that $D \sim D_{\parallel} \sim 10^{28}\text{ cm}^2/\text{s}$), so that in fact
+there is no noticeable drag of cosmic rays by the hydrodynamical motion and the
+renormalisation (9.139) of the velocity of sound is not required.
+
+Let us mention a few more problems considered in the framework of hydrody-
+namics taking into account the action of cosmic rays: the calculation of the gas
+flow in the galactic wind, see Refs. [92, 93] and references therein; weakly nonlinear
+motion in the framework of Burgers' equation [94]; the construction of a relativistic
+
+% Source book page 421
+hydrodynamics with cosmic rays taken into account [95]; the propagation of waves
+in a moving nonuniform medium [96--99]; and the effect of cosmic rays on the stel-
+lar (solar) wind, see Refs.~[100--102] and references therein. The most important of
+this type of problems is a self-consistent determination of the structure of shock
+waves that accelerate fast particles in a turbulent medium. This will be discussed
+in Chapter X.
+
+\section{Discussion}
+
+At the beginning of this chapter we listed some possible ways of explaining
+the effective confinement and mixing of cosmic rays within the Galaxy. Having
+presented methods of describing the propagation of cosmic rays, we return to this
+problem.
+
+We recall that we have to explain the high isotropy of the cosmic rays ($\delta \sim 10^{-3}$
+for energies $E \sim 10^{12}$--$10^{14}$ eV) and, correspondingly, their long residence time in the
+Galaxy, approximately $3 \cdot 10^3$ times longer than the time it requires to pass directly
+through the system (for $E_k \sim 10^9$ eV). Particles with energies up to $10^{17}$--$10^{19}$ eV
+and possibly with higher energies should effectively be confined. Apparently, up
+to $E \sim 10^{15}$ eV the cosmic-ray spectrum does not have sharp singularities, and
+the chemical composition and the anisotropy of the cosmic rays depend weakly
+on the energy of the particles. At larger energies the particle spectrum becomes
+somewhat steeper, the anisotropy depends strongly on the energy, and the character
+of the propagation of cosmic rays may change (however, it is not excluded that the
+spectrum becomes steeper due to special features of the acceleration processes of
+cosmic rays).
+
+The available data on cosmic rays agree well with the assumption that the motion
+of cosmic rays in the interstellar medium is diffusive in nature (at least up to
+energies $E \sim 10^{15}$ eV). The required characteristic value of the diffusion coefficient
+in this case is $D_h \approx 5 \cdot 10^{28}$ cm$^2$/s (for $E_k \approx 2$--$3$ GeV/nucleon and for a halo size
+$h_h \approx 10$ kpc). Apparently, in the gaseous disc of the Galaxy the diffusion coefficient
+$D_g$ is somewhat less: $D_g/D_h \approx 1\text{--}10$.
+
+We should note that an important feature of the interstellar medium is the
+strong nonuniformity of such parameters as the value of the magnetic field, the
+density of the gas, and its temperature. Therefore, the structure of the magnetic
+field, which determines the nature of the propagation of the cosmic rays is not the
+same in different regions of interstellar space. However, in most cases we use certain
+average characteristics both of the interstellar medium and of the cosmic rays.
+
+Let us give an important example. We can determine the diffusion coefficient of
+the cosmic rays from the relative abundance of secondary relativistic nuclei which
+originate in the fragmentation of cosmic rays in the interstellar gas. In this case the
+value of $D$ is in fact determined by the conditions of the propagation of particles in
+clouds of atomic and molecular hydrogen. On the other hand, the age of the cosmic
+rays and their spatial distribution in the Galaxy are mainly determined by diffusion
+in rarefied regions of the interstellar medium. But a feature such as the anisotropy
+of the cosmic rays measured on Earth is determined both by the local value (in the
+
+% Source book page 422
+vicinity of the Solar system) of the diffusion coefficient and by the average value of the diffusion coefficient, on which the cosmic-ray gradient depends.
+
+On the whole, using a single average value of the diffusion coefficient is in all cases a good approximation, since it does not lead to substantial discrepancies in interpretion of the data on cosmic rays. Thus, the values of the diffusion coefficient in clouds and in the intercloud medium turn out to be of the same order of magnitude.
+
+Apparently, the diffusive character of the propagation of cosmic rays is explained by the presence of a random component of the galactic magnetic field. In this case there are two main possibilities (and also nontrivial combinations of these mechanisms):
+
+1. Diffusion of charged particles in a highly turbulent large-scale magnetic field. The particles move adiabatically along the field lines, which walk randomly in the interstellar medium with a correlation length $L \gtrsim 10 \mathrm{\,pc}$.
+
+2. Diffusion due to scattering on small inhomogeneities of the magnetic field, both linear and nonlinear. For instance, the necessary value of $D$ can be obtained by assuming that there is a unique power-law spectrum of inhomogeneities from a fundamental scale $L \sim 100 \mathrm{\,pc}$ to $L_{\mathrm{min}} \sim 10^{12} \mathrm{\,cm}$ (see 9.49)), or by assuming that in the interstellar medium there is a collection of weak shock waves with a typical amplitude $(\Delta H/H)^2 \sim 0.1$ and a distance $L \sim 1 \mathrm{\,pc}$ between the fronts. In this case the width $\Delta L$ of the front should be rather small: $\Delta L \lesssim 10^{12} \mathrm{\,cm}$ (in this latter case the diffusion coefficient is proportional to the value $vL(H/\Delta H)^2$ for $\Delta L < r_H < L$).
+
+The physical realisation of this or the other possibility depends on the form of the spectrum of inhomogeneities of the interstellar magnetic field. Unfortunately, this spectrum is not known. The observational data make it possible to determine only the fundamental scale $L \sim 100 \mathrm{\,pc}$ of the turbulence, at which $\Delta H/H \gtrsim 1$ (see the references in Chapter II). The observations are not at variance either with the existence of a unique power-law spectrum of inhomogeneities [78] or with the presence of additional strong $(\Delta H/H \gtrsim 1)$ turbulent motion at scales $L \lesssim 10 \mathrm{\,pc}$ [79]. There is also a large number of theoretical papers devoted to investigating the formation of spectra of inhomogeneities in the interstellar medium under various conditions (see, in particular, Refs. [6, 80--88a]; additional references can be found in Refs. [6, 78, 78a]). It is not excluded that the problem of determining the spectrum of the random magnetic field in the interstellar medium might be solved in the future by investigating the spectrum of small-scale angular variations of the synchrotron galactic radio emission [80, 89, 89a].
+
+In \S 6 it was explained that if there are stream instabilities in cosmic rays in the interstellar medium, this is only for energies $E \lesssim 100 \mathrm{\,GeV}$.$^*$ It is possible that for these energies it is precisely the action of stream instabilities that leads to the observed energy dependence of the path length of the cosmic rays in matter. At the same time, for energies $E \gtrsim 100 \mathrm{\,GeV}$ the motion of relativistic particles must be controlled by another mechanism, for instance, random motion of the particles in the large-scale magnetic field, which leads to an energy independent diffusion
+
+$^*$Here we are not concerned with the question of the propagation of cosmic rays in the vicinity of their sources. In these conditions the role of plasma effects may be decisive in view of the high energy density of relativistic particles and their relatively high anisotropy.
+
+% Source book page 423
+coefficient.
+
+The question of cosmic rays with energies $E \gtrsim 10^{15}$ eV requires special discussion.
+The observed knee in the power-law spectrum of cosmic rays at $E \sim 10^{15}$ eV is
+usually associated either with special features of the spectrum of inhomogeneities
+of the magnetic field [90], or with a drift effect of charged particles transverse to
+the nonuniform magnetic field [91]. (The order of magnitude of the velocity of the
+drift motion of the particles is equal to $u_{\text{d}} \sim c r_H / R$. Here, $R$ is the characteristic
+radius of curvature of the magnetic field lines. Thus, in the ultrarelativistic limit
+the drift velocity increases with energy as $u_{\text{d}} \propto E$.) The propagation of cosmic rays
+of ultrahigh energies is discussed in Chapter IV.
+
+Let us elucidate the derivation of the diffusion equation (9.37). [21a]. We start
+from Eq. (9.28) which, using the definition (9.35) and under the condition $|\omega^\alpha(k)/$
+$kv| = v_{\text{A}}/v \ll 1$, can be written in the form
+\begin{equation*}
+\begin{aligned}
+\frac{\partial \overline{f}}{\partial t} &+ \mu v \frac{\partial \overline{f}}{\partial z} = \frac{v_{\text{A}}^2}{p^2} \left( \frac{\partial}{\partial p} p + \frac{v}{v_{\text{A}}} \frac{\partial}{\partial \mu} \right) \frac{1 - \mu^2}{2} \nu_\mu^+ \frac{p^3}{v^2} \left( \frac{\partial}{\partial p} + \frac{v}{v_{\text{A}}} \frac{1}{p} \frac{\partial}{\partial \mu} \right) \overline{f} \\
+&+ \frac{v_{\text{A}}^2}{p^2} \left( \frac{\partial}{\partial p} p - \frac{v}{v_{\text{A}}} \frac{\partial}{\partial \mu} \right) \frac{1 - \mu^2}{2} \nu_\mu^- \frac{p^3}{v^2} \left( \frac{\partial}{\partial p} - \frac{v}{v_{\text{A}}} \frac{1}{p} \frac{\partial}{\partial \mu} \right) \overline{f}.
+\end{aligned}
+\tag{I}
+\end{equation*}
+
+The effective frequencies $\nu_\mu^+$ and $\nu_\mu^-$ are defined by Eq. (9.35)
+\begin{equation*}
+\nu_\mu^\pm = 2\pi^2 |\omega_H| k_{\text{res}} W^\pm(k_{\text{res}}) / H_0^2,
+\tag{II}
+\end{equation*}
+where $W^+(k)$ and $W^-(k)$ are the spectral energy densities of the magnetohydrodynamic
+waves propagating along and opposite to the field $\boldsymbol{H}_0$ respectively.
+
+We use the representation (9.36):
+\begin{equation*}
+\overline{f} = f_0 + \delta f(\mu),
+\end{equation*}
+and average Eq. (I) over $\mu$. We obtain
+\begin{equation*}
+\begin{aligned}
+\frac{\partial f_0}{\partial t} + \frac{v}{2} \int_{-1}^1 \text{d}\mu \, \mu \frac{\partial}{\partial z} \delta f =& \frac{v_{\text{A}}^2}{p^2} \frac{\partial}{\partial p} \int_{-1}^1 \text{d}\mu \, \frac{1 - \mu^2}{4} (\nu_\mu^+ + \nu_\mu^-) \frac{p^4}{v^2} \frac{\partial f_0}{\partial p} \\
+&+ \frac{v_{\text{A}}}{p^2} \frac{\partial}{\partial p} p \int_{-1}^1 \text{d}\mu \, \frac{1 - \mu^2}{4} (\nu_\mu^+ - \nu_\mu^-) \frac{p^3}{v} \frac{1}{p} \frac{\partial}{\partial \mu} \delta f.
+\end{aligned}
+\tag{III}
+\end{equation*}
+
+It is convenient to transform the second term on the right-hand side of Eq. (III)
+into the form
+\begin{equation*}
+\frac{v}{2} \int_{-1}^1 \text{d}\mu \, \mu \frac{\partial \delta f}{\partial z} = \frac{v}{2} \frac{\partial}{\partial z} \int_{-1}^1 \text{d}\mu \, \frac{1 - \mu^2}{2} \frac{\partial}{\partial \mu} \delta f.
+\tag{IV}
+\end{equation*}
+
+% Source book page 424
+Let us now determine the relation between the functions $f_0$ and $(\partial/\partial\mu)\delta f$ in the
+diffusion approximation. We assume that the anisotropic part of the distribution
+function is small ($\delta f \ll f_0$), and consider the evolution of the distribution function
+for time intervals $\Delta t$ which are large in comparison with the characteristic relaxation
+time of the angular distribution function, $(\nu_\mu^+ + \nu_\mu^-)\Delta t \gg 1$. Using this inequality
+and keeping only the leading terms in Eq. (I), we obtain
+\begin{equation*}
+\mu v \frac{\partial f_0}{\partial z} = \frac{1}{p^2} \frac{\partial}{\partial\mu} \frac{v_{\rm A}}{v} \frac{1-\mu^2}{2} (\nu_\mu^+ - \nu_\mu^-) p^3 \frac{\partial f_0}{\partial p} + \frac{\partial}{\partial\mu} \frac{1-\mu^2}{2} (\nu_\mu^+ + \nu_\mu^-) \frac{\partial}{\partial\mu} \delta f.
+\tag{V}
+\end{equation*}
+
+Integrating the last equation term by term ($\int_{-1}^1 d\mu(\dots)$) we obtain:
+\begin{equation*}
+\frac{\partial}{\partial\mu} \delta f = - \frac{v}{\nu_\mu^+ + \nu_\mu^-} \frac{\partial f_0}{\partial z} - \frac{v_{\rm A}}{v} \frac{\nu_\mu^+ - \nu_\mu^-}{\nu_\mu^+ + \nu_\mu^-} p \frac{\partial f_0}{\partial p}.
+\tag{VI}
+\end{equation*}
+
+It is easy to see that Eq. (III) with the relations (IV) and (VI) taken into account
+is the desired closed equation for the function $f_0$ which coincides with Eq. (9.37)
+given in the text.

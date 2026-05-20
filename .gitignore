@@ -1,0 +1,26 @@
+Astrophysics of Cosmic Rays.pdf
+
+# LaTeX build byproducts
+*.aux
+*.idx
+*.ilg
+*.ind
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# OCR and extraction intermediates
+ocr_output/
+__pycache__/
+page*.png
+ch3_page_*.png
+*_ocr.txt
+*_text.txt
+*_text_full.txt
+*_summary_previous.tex
+*_before_gemini_gap.tex
+*_before_gemini_gaps.tex
+
+# Local scratch
+.DS_Store
