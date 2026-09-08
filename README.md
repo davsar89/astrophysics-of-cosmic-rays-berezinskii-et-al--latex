@@ -4,30 +4,49 @@ LaTeX transcription of the 1990 book by V. S. Berezinskii, S. V. Bulanov,
 V. A. Dogiel, V. L. Ginzburg, and V. S. Ptuskin; edited by V. L. Ginzburg
 and translated by L. J. Reinders.
 
-Run `make` from this directory to produce
-`output/pdf/astrophysics_of_cosmic_rays.pdf`. The build needs `latexmk` and
-a standard TeX Live installation with pdfLaTeX (including `latex-extra`,
-`latex-recommended`, and Latin Modern fonts). No OCR service or Python
-dependency is needed to build the book. `make clean` removes the build
-directory while retaining the deliverable PDF.
+<a href="docs/first-page.png"><img src="docs/first-page.png" alt="First page of the compiled LaTeX edition of Astrophysics of Cosmic Rays" width="420"></a>
 
-The project is arranged as follows:
+*First page of the compiled LaTeX edition. Click to enlarge.*
 
-- `astrophysics_of_cosmic_rays.tex`: document class, shared typography, and inputs.
-- `manuscript/`: front matter, ten chapters, and the references entry point.
-- `manuscript/references/`: one bibliography per chapter, preserving the book's
-  chapter-local citation numbers.
-- `figures/`: inspected crops from the original scan, without duplicate captions.
-- `output/pdf/`: the compiled book, kept locally and excluded from Git.
-- `source/`: the local original scan, excluded from Git.
-- `archive/transcription-history.tar.gz`: local recovery copy of the old OCR
-  fragments, superseded drafts, one-off scripts, and previous progress notes;
-  excluded from Git and unused by the build.
-- `build/`: disposable LaTeX intermediates, excluded from Git.
-- `tools/check_gamma_tables.py`: optional numerical verification of the
-  reconstructed absorption tables (NumPy and SciPy).
+## Build the book
 
-See [REVIEW.md](REVIEW.md) for the scope and evidence of the review, corrections
-to printed-source errors, and remaining fidelity concerns. Original historical
-observations and predictions have been retained. The original index has not
-been reconstructed for the new pagination.
+Requires `make`, `latexmk`, and a TeX Live installation with pdfLaTeX,
+Latin Modern fonts, and the packages listed in the
+[main document](astrophysics_of_cosmic_rays.tex).
+
+```sh
+make
+```
+
+The result is `output/pdf/astrophysics_of_cosmic_rays.pdf`. The PDF is generated
+locally and excluded from Git. No source scan, OCR service, or Python dependency
+is needed to build it. Run `make clean` to remove build intermediates while
+retaining the PDF.
+
+## Sources and review
+
+- [astrophysics_of_cosmic_rays.tex](astrophysics_of_cosmic_rays.tex): document
+  settings and manuscript inputs.
+- [manuscript/](manuscript/): front matter, ten chapters, and references.
+- [manuscript/references/](manuscript/references/): chapter-specific bibliography
+  lists, preserving the book's citation numbers.
+- [figures/](figures/): required figure crops from the original scan.
+- [REVIEW.md](REVIEW.md): restoration scope, corrections, verification evidence,
+  and remaining issues in the printed source.
+- [Electron diffusion errata](docs/electron_diffusion_errata.md): derivation and
+  numerical checks for the reconstructed equations 5.20–5.23.
+
+The transcription includes substantial restoration and targeted scientific
+corrections. Historical observations and interpretations are retained; it is not
+a modernization of the book. Some printed-source ambiguities remain, and the
+original index has not been reconstructed for the new pagination.
+
+An optional [numerical check](tools/check_gamma_tables.py) reproduces the corrected
+gamma-ray absorption tables. It requires NumPy and SciPy:
+
+```sh
+python3 tools/check_gamma_tables.py
+```
+
+Generated files, the local source scan, and the recovery archive are ignored by
+Git. Only the small first-page preview is included alongside the documentation.
