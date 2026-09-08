@@ -18,10 +18,11 @@ Latin Modern fonts, and the packages listed in the
 make
 ```
 
-The result is `output/pdf/astrophysics_of_cosmic_rays.pdf`. The PDF is generated
-locally and excluded from Git. No source scan, OCR service, or Python dependency
-is needed to build it. Run `make clean` to remove build intermediates while
-retaining the PDF.
+The result is [astrophysics_of_cosmic_rays.pdf](astrophysics_of_cosmic_rays.pdf)
+at the repository root. The compiled PDF is tracked in Git so it can be downloaded
+directly from the repository. No source scan, OCR service, or Python dependency is
+needed to build it. Run `make clean` to remove build intermediates while retaining
+the PDF.
 
 ## Sources and review
 
@@ -48,5 +49,6 @@ gamma-ray absorption tables. It requires NumPy and SciPy:
 python3 tools/check_gamma_tables.py
 ```
 
-Generated files, the local source scan, and the recovery archive are ignored by
-Git. Only the small first-page preview is included alongside the documentation.
+Build intermediates, the local source scan, and the recovery archive are ignored
+by Git. The compiled PDF and the small first-page preview are included alongside
+the documentation.

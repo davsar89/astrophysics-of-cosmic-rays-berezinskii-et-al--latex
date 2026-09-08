@@ -2,7 +2,7 @@
 source/*.pdf
 archive/
 
-# Generated files (the compiled PDF is kept locally, not versioned)
+# Generated files (the root-level compiled PDF is intentionally versioned)
 output/
 build/
 tmp/
