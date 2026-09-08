@@ -3,19 +3,24 @@
 % Packages
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
 \usepackage[margin=2.5cm,headheight=26pt]{geometry}
 \usepackage{graphicx}
 \usepackage{float}
+\usepackage[font=small,labelfont=bf]{caption}
 \usepackage{booktabs}
 \usepackage{multirow}
 \usepackage{array}
 \usepackage{tabularx}
 \usepackage{fancyhdr}
-\usepackage{hyperref}
-\usepackage{makeidx}
+\usepackage{emptypage}
 \usepackage{textcomp}
 \usepackage{bm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Astrophysics of Cosmic Rays},
+  pdfauthor={V. S. Berezinskii, S. V. Bulanov, V. A. Dogiel, V. L. Ginzburg, V. S. Ptuskin}}
 
 % Equation numbering by chapter
 \numberwithin{equation}{chapter}
@@ -23,37 +28,39 @@
 % Page style
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE]{\thepage\hspace{2em}\leftmark}
-\fancyhead[RO]{\rightmark\hspace{2em}\thepage}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[RE]{\small\itshape Astrophysics of Cosmic Rays}
+\fancyhead[LO]{\small\nouppercase{\leftmark}}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \Roman{chapter}}{}}
 \renewcommand{\headrulewidth}{0pt}
+\raggedbottom
+
+% Reserve room for three-digit page numbers in long contents entries.
+\makeatletter
+\renewcommand{\@pnumwidth}{2.5em}
+\renewcommand{\@tocrmarg}{4em}
+\makeatother
 
 % Graphics path
 \graphicspath{{figures/}}
 
-% Index
-\makeindex
-
-% Custom commands
-\newcommand{\Msun}{M_{\odot}}
-\newcommand{\ergs}{\,\text{erg/s}}
-\newcommand{\ergcm}{\,\text{erg}\,\text{cm}^{-3}}
-\newcommand{\cmcm}{\,\text{cm}^2/\text{s}}
-
 \begin{document}
 
-\input{frontmatter}
+\frontmatter
+\input{manuscript/frontmatter}
 
-\input{chapter01}  % I.   The Astrophysics of Cosmic Rays (General Review)
-\input{chapter02}  % II.  General Information on Cosmic Rays and on the Interstellar Medium
-\input{chapter03}  % III. The Proton-Nuclear Component
-\input{chapter04}  % IV.  Cosmic Rays of Ultrahigh Energies
-\input{chapter05}  % V.   The Electron Component and Radio Astronomy
-\input{chapter06}  % VI.  Gamma-Ray Astronomy
-\input{chapter07}  % VII. Gamma-Ray Astrophysics of VHE and UHE
-\input{chapter08}  % VIII.High-Energy Neutrino Astronomy
-\input{chapter09}  % IX.  Propagation of Cosmic Rays in the Interstellar Medium
-\input{chapter10}  % X.   Acceleration Mechanisms of Cosmic Rays
+\mainmatter
+\input{manuscript/chapter01}  % I.   The Astrophysics of Cosmic Rays (General Review)
+\input{manuscript/chapter02}  % II.  General Information on Cosmic Rays and on the Interstellar Medium
+\input{manuscript/chapter03}  % III. The Proton-Nuclear Component
+\input{manuscript/chapter04}  % IV.  Cosmic Rays of Ultrahigh Energies
+\input{manuscript/chapter05}  % V.   The Electron Component and Radio Astronomy
+\input{manuscript/chapter06}  % VI.  Gamma-Ray Astronomy
+\input{manuscript/chapter07}  % VII. Gamma-Ray Astrophysics of VHE and UHE
+\input{manuscript/chapter08}  % VIII.High-Energy Neutrino Astronomy
+\input{manuscript/chapter09}  % IX.  Propagation of Cosmic Rays in the Interstellar Medium
+\input{manuscript/chapter10}  % X.   Acceleration Mechanisms of Cosmic Rays
 
-\input{references}
+\input{manuscript/references}
 
 \end{document}

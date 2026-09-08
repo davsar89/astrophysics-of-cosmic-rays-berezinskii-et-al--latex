@@ -1,26 +1,25 @@
-Astrophysics of Cosmic Rays.pdf
+# Local source scan and recoverable transcription history
+source/*.pdf
+archive/
 
-# LaTeX build byproducts
+# Generated files (the compiled PDF is kept locally, not versioned)
+output/
+build/
+tmp/
 *.aux
+*.fdb_latexmk
+*.fls
 *.idx
 *.ilg
 *.ind
 *.log
 *.out
 *.toc
+*.lof
+*.lot
 *.synctex.gz
 
-# OCR and extraction intermediates
-ocr_output/
+# Local application state
+.claude/
 __pycache__/
-page*.png
-ch3_page_*.png
-*_ocr.txt
-*_text.txt
-*_text_full.txt
-*_summary_previous.tex
-*_before_gemini_gap.tex
-*_before_gemini_gaps.tex
-
-# Local scratch
 .DS_Store
